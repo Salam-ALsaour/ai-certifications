@@ -1,0 +1,25 @@
+Line 197:     enriched_data.append(item)
+Line 198: 
+Line 199: data_json = json.dumps(enriched_data, ensure_ascii=False, indent=2)
+Line 200: 
+Line 201: # Raw string for HTML
+Line 202: html_template = """<!DOCTYPE html>
+Line 203: <html lang="ar" dir="rtl" class="light">
+Line 204: <head>
+Line 205: <meta charset="UTF-8"/>
+Line 206: 
+Line 207: 
+Line 208: 
+Line 209: 
+Line 210: 
+Line 211: 
+Line 212: 
+Line 213: 
+Line 214: 
+Line 215: html{scroll-behavior:smooth}
+Line 216: 
+Line 217: /* ─── Design Tokens (Dark / Light) ───────────────────── */
+Line 218: :root {
+Line 219:   --page-bg: #f8fafc;
+Line 220:   --surface: #ffffff;
+Line 221:   --surface-card: #ffffff;

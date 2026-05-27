@@ -1,0 +1,61 @@
+function getCertModalContentHTML(cert) {
+  const brand = getBrandMatch(cert.p);
+  const logoSrc = getLogoSrc(cert);
+  
+  let logoHtml = '';
+  if (logoSrc) {
+    logoHtml = `<img src="${encodeURI(logoSrc)}" class="cert-modal-logo-large" alt="${cert.n}">`;
+  } else {
+    const initial = cert.p.replace(/[^a-zA-Z]/g,'')[0] || '?';
+    const color = AVATAR_COLORS[colorIdx++ % AVATAR_COLORS.length];
+    logoHtml = `<div class="logo-avatar" style="width:100%; height:100%; font-size:42px; background:${color}">${initial.toUpperCase()}</div>`;
+  }
+  
+  let skillsHtml = '';
+  if (cert.skills && cert.skills.length) {
+    skillsHtml = '<div class="skills-pill-box">';
+    cert.skills.forEach(sk => {
+      skillsHtml += `<span class="skills-pill">${sk}</span>`;
+    });
+    skillsHtml += '</div>';
+  }
+  
+  let syllabusHtml = '<ul class="syllabus-list">';
+  if (cert.syllabus && cert.syllabus.length) {
+    cert.syllabus.forEach(mod => {
+      syllabusHtml += `<li class="syllabus-item">${mod}</li>`;
+    });
+  } else {
+    syllabusHtml += `<li class="syllabus-item">مقدمة شاملة ومفاهيم أساسية</li>`;
+    syllabusHtml += `<li class="syllabus-item">دراسة وتطبيق عملي في بيئة سحابية</li>`;
+    syllabusHtml += `<li class="syllabus-item">مشروع تخرج حقيقي لتهيئة الطالب للتوظيف</li>`;
+  }
+  syllabusHtml += '</ul>';
+  
+  let actionsHtml = '';
+  const hasCourse = cert.courseUrl && cert.courseUrl.trim() !== '';
+  const hasExam = cert.examUrl && cert.examUrl.trim() !== '';
+  
+  if (hasCourse || hasExam) {
+    actionsHtml = '<div class="modal-action-buttons-box">';
+    if (cert.t === 'course') {
+      if (hasCourse) {
+        actionsHtml += `
+          <a class="modal-action-btn primary" href="${encodeURI(cert.courseUrl)}" target="_blank" rel="noopener noreferrer">
+            <i class="fa-solid fa-graduation-cap"></i>
+            <span>الذهاب للكورس (كورسيرا) / Coursera Course</span>
+          </a>`;
+      }
+      if (hasExam) {
+        actionsHtml += `
+          <a class="modal-action-btn secondary" href="${encodeURI(cert.examUrl)}" target="_blank" rel="noopener noreferrer">
+            <i class="fa-solid fa-graduation-cap"></i>
+            <span>الذهاب للكورس (الموقع الرسمي) / Course (Official)</span>
+          </a>`;
+      }
+    } else {
+      if (hasCourse) {
+        actionsHtml += `
+          <a class="modal-action-btn primary" href="${encodeURI(cert.courseUrl)}" target="_blank" rel="noopener noreferrer">
+            <i class="fa-solid fa-graduation-cap"></i>
+            <span>الذهاب 

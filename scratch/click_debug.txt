@@ -1,0 +1,215 @@
+--- BACKDROP CSS ---
+Class definition:
+.sidebar-backdrop {
+  display: none;
+}
+
+Class definition:
+.sidebar-backdrop {
+    position: fixed;
+    inset: 0;
+    background: rgba(9, 13, 22, 0.4);
+    backdrop-filter: blur(4px);
+    -webkit-backdrop-filter: blur(4px);
+    z-index: 1300;
+    opacity: 0;
+    visibility: hidden;
+    transition: opacity 0.3s ease, visibility 0.3s ease;
+  }
+
+
+--- Z-INDEX RULES ---
+max-width:1750px;width:95%;margin:0 auto;padding:0;
+  position:relative;z-index:2;
+}
+position: absolute;
+  width: 100%;
+  pointer-events: none;
+  -webkit-appearance: none;
+  appearance: none;
+  background: none;
+  outline: none;
+  height: 6px;
+  margin: 0;
+  z-index: 2;
+}
+position: absolute;
+  width: 100%;
+  height: 6px;
+  border-radius: 99px;
+  background: var(--border-strong);
+  z-index: 1;
+}
+position: fixed;
+    top: 0;
+    bottom: 0;
+    right: 0; /* Slide-out from right */
+    left: auto;
+    width: 320px;
+    z-index: 1400;
+    transform: translateX(100%); /* Slide off-screen right */
+    transition: transform 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+    border-radius: 0;
+    border: none;
+    border-left: 1px solid var(--border);
+    max-height: 100vh;
+    overflow-y: auto; /* Added to keep mobile drawer scrollable */
+    box-shadow: var(--shadow-lg);
+  }
+position: fixed;
+    inset: 0;
+    background: rgba(9, 13, 22, 0.4);
+    backdrop-filter: blur(4px);
+    -webkit-backdrop-filter: blur(4px);
+    z-index: 1300;
+    opacity: 0;
+    visibility: hidden;
+    transition: opacity 0.3s ease, visibility 0.3s ease;
+  }
+display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    position: fixed;
+    bottom: 24px;
+    left: 50%;
+    transform: translateX(-50%);
+    background: var(--accent);
+    color: #fff;
+    border: none;
+    padding: 12px 28px;
+    border-radius: 99px;
+    font-family: inherit;
+    font-weight: 700;
+    font-size: 15px;
+    box-shadow: 0 10px 25px var(--accent-glow);
+    z-index: 1200;
+    cursor: pointer;
+    transition: transform 0.2s, background 0.2s;
+  }
+position:fixed;
+  inset:0;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  padding:24px;
+  opacity:0;
+  visibility:hidden;
+  pointer-events:none;
+  z-index:1500;
+  transition:opacity .3s ease, visibility .3s ease;
+}
+position:relative;
+  width:min(780px,100%);
+  max-height:min(90vh,950px);
+  background:var(--surface);
+  border:1px solid var(--border);
+  border-radius:24px;
+  box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.5), inset 0 1px 0 rgba(255,255,255,0.1);
+  z-index: 10;
+  display: flex;
+  flex-direction: column;
+  animation: modalExit 0.2s ease forwards;
+  overflow: hidden;
+  padding: 0;
+}
+position: absolute;
+  top: 20px;
+  left: 20px;
+  width: 38px;
+  height: 38px;
+  border: 1px solid var(--border);
+  border-radius: 50%;
+  background: var(--surface-card);
+  color: var(--text-body);
+  font-size: 18px;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: var(--shadow-sm);
+  transition: all 0.3s;
+  z-index: 2000;
+}
+position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  width: 48px;
+  height: 48px;
+  border-radius: 50%;
+  background: var(--surface-card);
+  border: 1px solid var(--border);
+  box-shadow: var(--shadow-lg);
+  color: var(--text-body);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 18px;
+  cursor: pointer;
+  transition: all 0.2s cubic-bezier(0.4, 0, 0.2, 1);
+  z-index: 1610;
+  opacity: 0.9;
+  pointer-events: auto;
+}
+position: fixed;
+  bottom: 0; left: 0; right: 0;
+  background: var(--surface);
+  border-top: 1px solid var(--border-strong);
+  box-shadow: 0 -10px 30px rgba(0,0,0,0.1);
+  padding: 16px 32px;
+  transform: translateY(100%);
+  transition: transform 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+  z-index: 1200;
+  backdrop-filter: blur(12px);
+}
+position: fixed;
+  inset: 0;
+  background: rgba(9,13,22,0.4);
+  backdrop-filter: blur(8px);
+  z-index: 1600;
+  display: none;
+  align-items: center;
+  justify-content: center;
+  padding: 24px;
+}
+position: fixed;
+  bottom: 24px;
+  right: 24px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  z-index: 2000;
+  max-width: 380px;
+  width: 90%;
+  pointer-events: none;
+}
+width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  background: linear-gradient(135deg, var(--accent) 0%, var(--accent-mid) 100%);
+  color: #fff;
+  font-size: 15px;
+  font-weight: 800;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 4px 10px var(--accent-glow);
+  z-index: 5;
+}
+
+--- STAT CARDS HTML ---
+<div class="s-card active-stat" id="stat-all" onclick="filterByQuick('all')">
+<div class="s-card-num">
+<div class="s-card-label">
+<div class="s-card" id="stat-l1" onclick="filterByQuick('l1')">
+<div class="s-card-num" style="color:#2dd4bf">
+<div class="s-card-label">
+<div class="s-card" id="stat-l2" onclick="filterByQuick('l2')">
+<div class="s-card-num" style="color:#60a5fa">
+<div class="s-card-label">
+<div class="s-card" id="stat-l3" onclick="filterByQuick('l3')">
+<div class="s-card-num" style="color:#c084fc">
+<div class="s-card-label">
+<div class="s-card" id="stat-supported" onclick="filterByQuick('sup')">
+<div class="s-card-num" style="color:#fbbf24">
+<div class="s-card-label">

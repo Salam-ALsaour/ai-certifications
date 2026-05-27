@@ -1,0 +1,25 @@
+Line 3853:     localStorage.setItem('theme', 'dark');
+Line 3854:   }
+Line 3855:   updateThemeToggleButton();
+Line 3856: }
+Line 3857: 
+Line 3858: function toggleMobileSidebar() {
+Line 3859:   const sidebar = document.getElementById('sidebarFilters');
+Line 3860:   const backdrop = document.getElementById('sidebarBackdrop');
+Line 3861:   if (sidebar && backdrop) {
+Line 3862:     sidebar.classList.toggle('show');
+Line 3863:     backdrop.classList.toggle('show');
+Line 3864:   }
+Line 3865: }
+Line 3866: 
+Line 3867: function changeView(mode) {
+Line 3868:   currentView = mode;
+Line 3869:   const tblBtn = document.getElementById('btn-view-table');
+Line 3870:   const grdBtn = document.getElementById('btn-view-grid');
+Line 3871: 
+Line 3872: 
+Line 3873: 
+Line 3874: 
+Line 3875: 
+Line 3876: 
+Line 3877: 

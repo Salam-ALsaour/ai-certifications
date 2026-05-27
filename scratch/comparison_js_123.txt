@@ -1,0 +1,23 @@
+function toggleComparison(certName, event) {
+2029 function updateCompareDrawer() {
+2056 function removeCompare(name) {
+2061 function clearComparison() {
+2066 function openComparisonModal() {
+2149 function closeComparisonModal() {
+2155 function handleOutsideClickComparison(e) {
+2173 function applyFilters() {
+2246 function resetAllFilters() {
+2263 function parseCost(c) {
+2270 function sortRows(rows, key, dir) {
+2280 function levelClass(l) {
+2286 function levelIcon(l) {
+2292 function levelLabel(l) {
+2299 function costHTML(c) {
+2306 function supBadge(s) {
+2316 function buildSections() {
+2381 function renderSection(secId, rows) {
+2526 function sortSection(secId, key) {
+2550 function getCertModalContentHTML(cert) {
+2680 function navigateModal(direction) {
+
+"}

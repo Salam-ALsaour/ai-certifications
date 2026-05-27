@@ -1,0 +1,116 @@
+Occurrence 1:
+ if (!cert) return;
+
+3850:   
+
+3851:   const isChecked = event.target.checked;
+
+3852:   const idx = comparedCerts.findIndex(c => function applyFilters() {
+
+3853:   const query = document.getElementById('searchInput').value.trim().toLowerCase();
+
+3854:   
+
+3855:   const isFiltered = query || selectedMinPrice > 0 || selectedMaxPrice < 2500 || selectedSupport !== 'all' || activeQuickFilter !== 'all' 
+----------------------------------------
+Occurrence 2:
+
+3860:   SECTIONS.forEach((sec, si) => {
+
+3861:     const secId = 'sec-' + si;
+
+3862:   const idx = comparedCerts.findIndex(c => c.n === certName);
+
+3863:   if (isChecked && idx === -1) {
+
+3864:     if (comparedCerts.length >= 3) {
+
+3865:       showToast("يمكنك مقارنة 3 شهادات فقط", "warning");
+
+3866:       event.target.checked = false;
+
+3867:       return;
+
+3868:     }
+
+3869:     comparedCerts.pu
+----------------------------------------
+Occurrence 3:
+paredCerts.findIndex(c => c.n === certName);
+
+3863:   if (isChecked && idx === -1) {
+
+3864:     if (comparedCerts.length >= 3) {
+
+3865:       showToast("يمكنك مقارنة 3 شهادات فقط", "warning");
+
+3866:       event.target.checked = false;
+
+3867:       return;
+
+3868:     }
+
+3869:     comparedCerts.push(cert);
+
+3870:   } else if (!isChecked && idx > -1) {
+
+3871:     comparedCerts.splice(idx, 1);
+
+3872:
+----------------------------------------
+Occurrence 4:
+"warning");
+
+3866:       event.target.checked = false;
+
+3867:       return;
+
+3868:     }
+
+3869:     comparedCerts.push(cert);
+
+3870:   } else if (!isChecked && idx > -1) {
+
+3871:     comparedCerts.splice(idx, 1);
+
+3872:   }
+
+3873:   updateComparisonUI();
+
+3874: }
+
+3875: 
+
+3876: /* ═══════════════════════════════════════════
+<truncated 4191 bytes>
+ecId + '-count');
+
+3962:     if (countEl) countEl.t
+----------------------------------------
+Occurrence 5:
+    }
+
+3869:     comparedCerts.push(cert);
+
+3870:   } else if (!isChecked && idx > -1) {
+
+3871:     comparedCerts.splice(idx, 1);
+
+3872:   }
+
+3873:   updateComparisonUI();
+
+3874: }
+
+3875: 
+
+3876: /* ═══════════════════════════════════════════
+<truncated 4191 bytes>
+ecId + '-count');
+
+3962:     if (countEl) countEl.textContent = rows.length + ' شهادة';
+
+3963:     
+
+3964:     const secEl = document.
+----------------------------------------

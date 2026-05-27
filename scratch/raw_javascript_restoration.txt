@@ -1,0 +1,363 @@
+=========================================
+TARGET: function toggleFavorite
+=========================================
+--- MATCH IN STEP 123 ---
+function toggleFavorite(name, event) {
+1976 function toggleFavFilter() {
+1983 function filterByQuick(stat) {
+1995 function toggleProviderFilter(prov) {
+2008 function toggleComparison(certName, event) {
+2029 function updateCompareDrawer() {
+2056 function removeCompare(name) {
+2061 function clearComparison() {
+2066 function openComparisonModal() {
+2149 function closeComparisonModal() {
+2155 function handleOutsideClickComparison(e) {
+2173 function applyFilters() {
+2246 function resetAllFilters() {
+2263 function parseCost(c) {
+2270 function sortRows(rows, key, dir) {
+2280 function levelClass(l) {
+2286 function levelIcon(l) {
+2292 function levelLabel(l) {
+2299 function costHTML(c) {
+2306 function supBadge(s) {
+2316 function buildSections() {
+2381 function renderSection(secId, rows) {
+2526 function sortSection(secId, key) {
+2550 function getCertModalContentHTML(cert) {
+2680 function navigateModal(direction) {
+
+"}
+
+----------------------------------------
+=========================================
+TARGET: function toggleFavFilter
+=========================================
+--- MATCH IN STEP 123 ---
+function toggleFavFilter() {
+1983 function filterByQuick(stat) {
+1995 function toggleProviderFilter(prov) {
+2008 function toggleComparison(certName, event) {
+2029 function updateCompareDrawer() {
+2056 function removeCompare(name) {
+2061 function clearComparison() {
+2066 function openComparisonModal() {
+2149 function closeComparisonModal() {
+2155 function handleOutsideClickComparison(e) {
+2173 function applyFilters() {
+2246 function resetAllFilters() {
+2263 function parseCost(c) {
+2270 function sortRows(rows, key, dir) {
+2280 function levelClass(l) {
+2286 function levelIcon(l) {
+2292 function levelLabel(l) {
+2299 function costHTML(c) {
+2306 function supBadge(s) {
+2316 function buildSections() {
+2381 function renderSection(secId, rows) {
+2526 function sortSection(secId, key) {
+2550 function getCertModalContentHTML(cert) {
+2680 function navigateModal(direction) {
+
+"}
+
+----------------------------------------
+=========================================
+TARGET: function filterByQuick
+=========================================
+--- MATCH IN STEP 123 ---
+function filterByQuick(stat) {
+1995 function toggleProviderFilter(prov) {
+2008 function toggleComparison(certName, event) {
+2029 function updateCompareDrawer() {
+2056 function removeCompare(name) {
+2061 function clearComparison() {
+2066 function openComparisonModal() {
+2149 function closeComparisonModal() {
+2155 function handleOutsideClickComparison(e) {
+2173 function applyFilters() {
+2246 function resetAllFilters() {
+2263 function parseCost(c) {
+2270 function sortRows(rows, key, dir) {
+2280 function levelClass(l) {
+2286 function levelIcon(l) {
+2292 function levelLabel(l) {
+2299 function costHTML(c) {
+2306 function supBadge(s) {
+2316 function buildSections() {
+2381 function renderSection(secId, rows) {
+2526 function sortSection(secId, key) {
+2550 function getCertModalContentHTML(cert) {
+2680 function navigateModal(direction) {
+
+"}
+
+----------------------------------------
+=========================================
+TARGET: function toggleProviderFilter
+=========================================
+--- MATCH IN STEP 123 ---
+function toggleProviderFilter(prov) {
+2008 function toggleComparison(certName, event) {
+2029 function updateCompareDrawer() {
+2056 function removeCompare(name) {
+2061 function clearComparison() {
+2066 function openComparisonModal() {
+2149 function closeComparisonModal() {
+2155 function handleOutsideClickComparison(e) {
+2173 function applyFilters() {
+2246 function resetAllFilters() {
+2263 function parseCost(c) {
+2270 function sortRows(rows, key, dir) {
+2280 function levelClass(l) {
+2286 function levelIcon(l) {
+2292 function levelLabel(l) {
+2299 function costHTML(c) {
+2306 function supBadge(s) {
+2316 function buildSections() {
+2381 function renderSection(secId, rows) {
+2526 function sortSection(secId, key) {
+2550 function getCertModalContentHTML(cert) {
+2680 function navigateModal(direction) {
+
+"}
+
+----------------------------------------
+=========================================
+TARGET: function toggleSupportFilter
+=========================================
+--- MATCH IN STEP 190 ---
+function toggleSupportFilter(sup) {\
+  selectedSupport = sup;\
+  const pills = document.querySelectorAll('.support-pill');\
+  pills.forEach(p => {\
+    p.classList.remove('active');\
+    if (p.getAttribute('data-sup') === sup) {\
+      p.classList.add('active');\
+    }\
+  });\
+  applyFilters();\
+}"","StartLine":"1996","TargetContent":""function toggleProviderFilter(prov) {\
+  selectedProvider = prov;\
+  const pills = document.querySelectorAll('.provider-pill');\
+  pills.forEach(p => {\
+    p.classList.remove('active');\
+    if (p.textContent.includes(prov) || (prov==='all' && p.id==='prov-all')) {\
+      p.classList.add('active');\
+    }\
+  });\
+  applyFilters();\
+}"","TargetFile":""c:\\\\Users\\\\salam\\\\OneDrive\\\\سطح المكتب\\\\Git_Hub_Repos\\\\AI Professional Certificates\\\\scratch\\\\build_html.py"","toolAction":""Adding toggleSupportFilter javascript function"","toolSummary":""Replace file content""}}]}
+
+----------------------------------------
+=========================================
+TARGET: function toggleClassificationFilter
+=========================================
+--- MATCH IN STEP 1335 ---
+function toggleClassificationFilter(type) {\
+  selectedClassification = type;\
+  const pills = document.querySelectorAll('.classification-pill');\
+  pills.forEach(p => {\
+    p.classList.remove('active');\
+  });\
+  const activePill = document.getElementById('class-' + type);\
+  if (activePill) {\
+    activePill.classList.add('active');\
+  }\
+  applyFilters();\
+}"","StartLine":"3771","TargetContent":""function toggleSupportFilter(sup) {\
+  selectedSupport = sup;\
+  const pills = document.querySelectorAll('.support-pill');\
+  pills.forEach(p => {\
+    p.classList.remove('active');\
+    if (p.getAttribute('data-sup') === sup) {\
+      p.classList.add('active');\
+    }\
+  });\
+  applyFilters();\
+}"","TargetFile":""c:\\\\Users\\\\salam\\\\OneDrive\\\\سطح المكتب\\\\Git_Hub_Repos\\\\AI Professional Certificates\\\\scratch\\\\build_html.py"","toolAction":""Adding toggleClassificationFilter function"","toolSummary":""Updating build_html.py JS filter functions""}}]}
+
+----------------------------------------
+=========================================
+TARGET: function toggleComparison
+=========================================
+--- MATCH IN STEP 123 ---
+function toggleComparison(certName, event) {
+2029 function updateCompareDrawer() {
+2056 function removeCompare(name) {
+2061 function clearComparison() {
+2066 function openComparisonModal() {
+2149 function closeComparisonModal() {
+2155 function handleOutsideClickComparison(e) {
+2173 function applyFilters() {
+2246 function resetAllFilters() {
+2263 function parseCost(c) {
+2270 function sortRows(rows, key, dir) {
+2280 function levelClass(l) {
+2286 function levelIcon(l) {
+2292 function levelLabel(l) {
+2299 function costHTML(c) {
+2306 function supBadge(s) {
+2316 function buildSections() {
+2381 function renderSection(secId, rows) {
+2526 function sortSection(secId, key) {
+2550 function getCertModalContentHTML(cert) {
+2680 function navigateModal(direction) {
+
+"}
+
+----------------------------------------
+=========================================
+TARGET: function updateCompareDrawer
+=========================================
+--- MATCH IN STEP 123 ---
+function updateCompareDrawer() {
+2056 function removeCompare(name) {
+2061 function clearComparison() {
+2066 function openComparisonModal() {
+2149 function closeComparisonModal() {
+2155 function handleOutsideClickComparison(e) {
+2173 function applyFilters() {
+2246 function resetAllFilters() {
+2263 function parseCost(c) {
+2270 function sortRows(rows, key, dir) {
+2280 function levelClass(l) {
+2286 function levelIcon(l) {
+2292 function levelLabel(l) {
+2299 function costHTML(c) {
+2306 function supBadge(s) {
+2316 function buildSections() {
+2381 function renderSection(secId, rows) {
+2526 function sortSection(secId, key) {
+2550 function getCertModalContentHTML(cert) {
+2680 function navigateModal(direction) {
+
+"}
+
+----------------------------------------
+=========================================
+TARGET: function removeCompare
+=========================================
+--- MATCH IN STEP 123 ---
+function removeCompare(name) {
+2061 function clearComparison() {
+2066 function openComparisonModal() {
+2149 function closeComparisonModal() {
+2155 function handleOutsideClickComparison(e) {
+2173 function applyFilters() {
+2246 function resetAllFilters() {
+2263 function parseCost(c) {
+2270 function sortRows(rows, key, dir) {
+2280 function levelClass(l) {
+2286 function levelIcon(l) {
+2292 function levelLabel(l) {
+2299 function costHTML(c) {
+2306 function supBadge(s) {
+2316 function buildSections() {
+2381 function renderSection(secId, rows) {
+2526 function sortSection(secId, key) {
+2550 function getCertModalContentHTML(cert) {
+2680 function navigateModal(direction) {
+
+"}
+
+----------------------------------------
+=========================================
+TARGET: function clearComparison
+=========================================
+--- MATCH IN STEP 123 ---
+function clearComparison() {
+2066 function openComparisonModal() {
+2149 function closeComparisonModal() {
+2155 function handleOutsideClickComparison(e) {
+2173 function applyFilters() {
+2246 function resetAllFilters() {
+2263 function parseCost(c) {
+2270 function sortRows(rows, key, dir) {
+2280 function levelClass(l) {
+2286 function levelIcon(l) {
+2292 function levelLabel(l) {
+2299 function costHTML(c) {
+2306 function supBadge(s) {
+2316 function buildSections() {
+2381 function renderSection(secId, rows) {
+2526 function sortSection(secId, key) {
+2550 function getCertModalContentHTML(cert) {
+2680 function navigateModal(direction) {
+
+"}
+
+----------------------------------------
+=========================================
+TARGET: function openComparisonModal
+=========================================
+--- MATCH IN STEP 123 ---
+function openComparisonModal() {
+2149 function closeComparisonModal() {
+2155 function handleOutsideClickComparison(e) {
+2173 function applyFilters() {
+2246 function resetAllFilters() {
+2263 function parseCost(c) {
+2270 function sortRows(rows, key, dir) {
+2280 function levelClass(l) {
+2286 function levelIcon(l) {
+2292 function levelLabel(l) {
+2299 function costHTML(c) {
+2306 function supBadge(s) {
+2316 function buildSections() {
+2381 function renderSection(secId, rows) {
+2526 function sortSection(secId, key) {
+2550 function getCertModalContentHTML(cert) {
+2680 function navigateModal(direction) {
+
+"}
+
+----------------------------------------
+=========================================
+TARGET: function closeComparisonModal
+=========================================
+--- MATCH IN STEP 123 ---
+function closeComparisonModal() {
+2155 function handleOutsideClickComparison(e) {
+2173 function applyFilters() {
+2246 function resetAllFilters() {
+2263 function parseCost(c) {
+2270 function sortRows(rows, key, dir) {
+2280 function levelClass(l) {
+2286 function levelIcon(l) {
+2292 function levelLabel(l) {
+2299 function costHTML(c) {
+2306 function supBadge(s) {
+2316 function buildSections() {
+2381 function renderSection(secId, rows) {
+2526 function sortSection(secId, key) {
+2550 function getCertModalContentHTML(cert) {
+2680 function navigateModal(direction) {
+
+"}
+
+----------------------------------------
+=========================================
+TARGET: function handleOutsideClickComparison
+=========================================
+--- MATCH IN STEP 123 ---
+function handleOutsideClickComparison(e) {
+2173 function applyFilters() {
+2246 function resetAllFilters() {
+2263 function parseCost(c) {
+2270 function sortRows(rows, key, dir) {
+2280 function levelClass(l) {
+2286 function levelIcon(l) {
+2292 function levelLabel(l) {
+2299 function costHTML(c) {
+2306 function supBadge(s) {
+2316 function buildSections() {
+2381 function renderSection(secId, rows) {
+2526 function sortSection(secId, key) {
+2550 function getCertModalContentHTML(cert) {
+2680 function navigateModal(direction) {
+
+"}
+
+----------------------------------------

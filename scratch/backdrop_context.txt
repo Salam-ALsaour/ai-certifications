@@ -1,0 +1,30 @@
+Line 4784: function toggleTheme() {
+Line 4785:   if (document.documentElement.classList.contains('dark')) {
+Line 4786:     document.documentElement.classList.remove('dark');
+Line 4787:     document.documentElement.classList.add('light');
+Line 4788:     localStorage.setItem('theme', 'light');
+Line 4789:   } else {
+Line 4790:     document.documentElement.classList.add('dark');
+Line 4791:     document.documentElement.classList.remove('light');
+Line 4792:     localStorage.setItem('theme', 'dark');
+Line 4793:   }
+Line 4794:   updateThemeToggleButton();
+Line 4795: }
+Line 4796: 
+Line 4797: function toggleMobileSidebar() {
+Line 4798:   const sidebar = document.getElementById('sidebarFilters');
+Line 4799:   const backdrop = document.getElementById('sid═══════ */
+Line 4800: const LEVEL_ORDER = {'مبتدئ':1,'مبتدئ - متوسط':2,'متوسط':3,'متقدم':4};
+Line 4801: const SUP_ORDER   = {'محترف + هدف':1,'هدف فقط':2,'محترف فقط':3,'غير مدعومة':4};
+Line 4802: const SECTIONS = [
+Line 4803:   {key:'مبتدئ',  levels:['مبتدئ','مبتدئ - متوسط']},
+Line 4804:   {key:'متوسط',  levels:['متوسط']},
+Line 4805:   {key:'متقدم',  levels:['متقدم']}
+Line 4806: ];
+Line 4807: 
+Line 4808: function applyFilters() {
+Line 4809:   const query = document.getElementById('searchInput').value.trim().toLowerCase();
+Line 4810:   
+Line 4811: 
+Line 4812:   
+Line 4813:   const isFiltered = query || selectedMinPrice > 0 || selectedMaxPrice < 2500 || selectedSupport !== 'all' || activeQuickFilter !== 'all' || selectedProvider !== 'all' || showFavoritesOnly;

@@ -1,0 +1,7 @@
+function toggleComparison(certName, event) {
+2009:   const cert = DATA.find(c => c.n === certName);
+2010:   if (!cert) return;
+2011:   
+2012:   const isChecked = event.target.checked;
+The above content does NOT show the entire file contents. If you need to view any lines of the file which were not shown to complete your task, call this tool again to view those lines.
+"}

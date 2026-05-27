@@ -1,0 +1,50 @@
+4921:   selectedProvider = 'all';
+4922:   const pills = document.querySelectorAll('.provider-pill');
+4923:   pills.forEach(p => {
+4924:     p.classList.remove('active');
+4925:     if (p.id === 'prov-all') p.classList.add('active');
+4926:   });
+4927:   
+4928:   selectedSupport = 'all';
+4929:   const supPills = document.querySelectorAll('.support-pill');
+4930:   supPills.forEach(p => {
+4931:     p.classList.remove('active');
+4932:     if (p.id === 'sup-all') p.classList.add('active');
+4933:   });
+4934:   
+4935:   filterByQuick('all');
+4936: }
+4937: 
+4938: function parseCost(c) {
+4939:   const l = (c||'').toLowerCase();
+4940:   if (l.includes('مجاني') || l.includes('free')) return 0;
+4941:   const m = c.replace(/,/g,'').match(/[\d.]+/);
+4942:   return m ? parseFloat(m[0]) : -1;
+4943: }
+4944: 
+4945: function sortRows(rows, key, dir) {
+4946:   return [...rows].sort((a, b) => {
+4947:     let va, vb;
+4948:     if (key === 'name')    { va = a.n; vb = b.n; return dir==='asc' ? va.localeCompare(vb,'ar') : vb.localeCompare(va,'ar'); }
+4949:     if (key === 'cost')    { va = parseCost(a.c); vb = parseCost(b.c); return dir==='asc' ? va-vb : vb-va; }
+4950:     if (key === 'support') { va = SUP_ORDER[a.s]||9; vb = SUP_ORDER[b.s]||9; return dir==='asc' ? va-vb : vb-va; }
+4951:     return 0;
+4952:   });
+4953: }
+4954: 
+4955: function levelClass(l) {
+4956:   if (l==='مبتدئ') return 'l1';
+4957:   if (l==='متوسط') return 'l2';
+4958:   if (l==='متقدم') return 'l3';
+4959:   return 'lm';
+4960: }
+4961: function levelIcon(l) {
+4962:   if (l==='مبتدئ') return 'fa-seedling';
+4963:   if (l==='متوسط') return 'fa-layer-group';
+4964:   if (l==='متقدم') return 'fa-rocket';
+4965:   return 'fa-chart-line';
+4966: }
+4967: function levelLabel(l) {
+4968:   if (l==='مبتدئ') return 'المستوى المبتدئ';
+4969:   if (l==='متوسط') return 'المستوى المتوسط';
+4970:   if (l==='متقدم') return 'المستوى المتقدم';

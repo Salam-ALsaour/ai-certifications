@@ -1,0 +1,84 @@
+function toggleComparison(certName, event) {\r
+3848:   const cert = DATA.find(c => c.n === certName);\r
+3849:   if (!cert) return;\r
+3850:   \r
+3851:   const isChecked = event.target.checked;\r
+3852:   const idx = comparedCerts.findIndex(c => function applyFilters() {\r
+3853:   const query = document.getElementById('searchInput').value.trim().toLowerCase();\r
+3854:   \r
+3855:   const isFiltered = query || selectedMinPrice > 0 || selectedMaxPrice < 2500 || selectedSupport !== 'all' || activeQuickFilter !== 'all' || selectedProvider !== 'all' || selectedClassification !== 'all' || showFavoritesOnly;\r
+3856:   document.getElementById('resetBtn').style.display = isFiltered ? 'inline-flex' : 'none';\r
+3857:   \r
+3858:   let globalMatches = [];\r
+3859:   \r
+3860:   SECTIONS.forEach((sec, si) => {\r
+3861:     const secId = 'sec-' + si;\r
+3862:   const idx = comparedCerts.findIndex(c => c.n === certName);\r
+3863:   if (isChecked && idx === -1) {\r
+3864:     if (comparedCerts.length >= 3) {\r
+3865:       showToast("يمكنك مقارنة 3 شهادات فقط", "warning");\r
+3866:       event.target.checked = false;\r
+3867:       return;\r
+3868:     }\r
+3869:     comparedCerts.push(cert);\r
+3870:   } else if (!isChecked && idx > -1) {\r
+3871:     comparedCerts.splice(idx, 1);\r
+3872:   }\r
+3873:   updateComparisonUI();\r
+3874: }\r
+3875: \r
+3876: /* ═══════════════════════════════════════════
+<truncated 4191 bytes>
+ecId + '-count');\r
+3962:     if (countEl) countEl.textContent = rows.length + ' شهادة';\r
+3963:     \r
+3964:     const secEl = document.getElementById(secId);\r
+3965:     if (secEl) {\r
+3966:       secEl.style.display = rows.length === 0 && isFiltered ? 'none' : '';\r
+3967:     }\r
+3968:   });\r
+3969:   \r
+3970:   filteredListGlobal = globalMatches;\r
+3971:   const badgeEl = document.getElementById('shownCountBadge');\r
+3972:   if (badgeEl) {\r
+3973:     badgeEl.textContent = `عرض ${globalMatches.length} من 46 شهادة`;\r
+3974:   }\r
+3975:   updateRoiCalculator();\r
+3976: }\r
+3977: \r
+3978: function resetAllFilters() {\r
+3979:   document.getElementById('searchInput').value = '';\r
+3980:   showFavoritesOnly = false;\r
+3981:   document.getElementById('favFilterToggle').classList.remove('active');\r
+3982:   \r
+3983:   selectedMinPrice = 0;\r
+3984:   selectedMaxPrice = 2500;\r
+3985:   const minInput = document.getElementById('priceMin');\r
+3986:   const maxInput = document.getElementById('priceMax');\r
+3987:   if (minInput && maxInput) {\r
+3988:     minInput.value = 0;\r
+3989:     maxInput.value = 2500;\r
+3990:     document.getElementById('minVal').textContent = '$0';\r
+3991:     document.getElementById('maxVal').textContent = '$2500+';\r
+3992:     updateSliderTrack();\r
+3993:   }\r
+3994:   \r
+3995:   selectedProvider = 'all';\r
+3996:   const pills = document.querySelectorAll('.provider-pill');\r
+3997:   pills.forEach(p => {\r
+3998:     p.classList.remove('active');\r
+3999:     if (p.id === 'prov-all') p.classList.add('active');\r
+4000:   });\r
+4001:   \r
+4002:   selectedSupport = 'all';\r
+4003:   const supPills = document.querySelectorAll('.support-pill');\r
+4004:   supPills.forEach(p => {\r
+4005:     p.classList.remove('active');\r
+4006:     if (p.id === 'sup-all') p.classList.add('active');\r
+4007:   });\r
+4008:   \r
+4009:   filterByQuick('all');\r
+4010: }\r
+4011: \r
+The above content does NOT show the entire file contents. If you need to view any lines of the file which were not shown to complete your task, call this tool again to view those lines.
+"}

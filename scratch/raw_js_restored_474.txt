@@ -1,0 +1,86 @@
+Created At: 2026-05-26T19:40:32Z
+Completed At: 2026-05-26T19:40:32Z
+File Path: `file:///c:/Users/salam/OneDrive/%D8%B3%D8%B7%D8%AD%20%D8%A7%D9%84%D9%85%D9%83%D8%AA%D8%A8/Git_Hub_Repos/AI%20Professional%20Certificates/scratch/build_html.py`
+Total Lines: 3039
+Total Bytes: 112771
+Showing lines 2085 to 2160
+The following code has been modified to include a line number before every line, in the format: <line_number>: <original_line>. Please note that any changes targeting the original code should remove the line number, colon, and leading space.
+2085:   return `<div class="cert-provider-sub"><i class="fa-solid fa-building"></i>${provider}</div>`;
+2086: }
+2087: 
+2088: /* ══════════════════════════════════════════════
+2089:    STATE & CONTROLLER
+2090:    ══════════════════════════════════════════════ */
+2091: let currentView = 'table'; // 'table' or 'grid'
+2092: let activeQuickFilter = 'all'; // 'all', 'l1', 'l2', 'l3', 'sup'
+2093: let selectedProvider = 'all'; 
+2094: let selectedSupport = 'all';
+2095: let selectedMinPrice = 0;
+2096: let selectedMaxPrice = 2500;
+2097: let favorites = JSON.parse(localStorage.getItem('cert_bookmarks') || '[]');
+2098: let showFavoritesOnly = false;
+2099: let comparedCerts = []; // stores full objects, max 3
+2100: let sortState = {}; // {sectionId: {key, dir}}
+2101: let filteredListGlobal = []; // Used for modal gallery arrows navigation
+2102: let activeCertIndex = -1;
+2103: 
+2104: // Init Theme from LocalStorage or System Preference
+2105: if (localStorage.getItem('theme') === 'dark' || (!localStorage.getItem('theme') && window.matchMedia('(prefers-color-scheme: dark)').matches)) {
+2106:   document.documentElement.classList.add('dark');
+2107:   document.documentElement.classList.remove('light');
+2108: } else {
+2109:   document.documentElement.classList.remove('dark');
+2110:   document.documentElement.classList
+<truncated 6 bytes>
+light');
+2111: }
+2112: 
+2113: function updateThemeToggleButton() {
+2114:   const isDark = document.documentElement.classList.contains('dark');
+2115:   const btn = document.getElementById('themeToggle');
+2116:   if (btn) {
+2117:     btn.innerHTML = isDark ? '<i class="fa-solid fa-sun"></i>' : '<i class="fa-solid fa-moon"></i>';
+2118:   }
+2119: }
+2120: 
+2121: function toggleTheme() {
+2122:   if (document.documentElement.classList.contains('dark')) {
+2123:     document.documentElement.classList.remove('dark');
+2124:     document.documentElement.classList.add('light');
+2125:     localStorage.setItem('theme', 'light');
+2126:   } else {
+2127:     document.documentElement.classList.add('dark');
+2128:     document.documentElement.classList.remove('light');
+2129:     localStorage.setItem('theme', 'dark');
+2130:   }
+2131:   updateThemeToggleButton();
+2132: }
+2133: 
+2134: function changeView(mode) {
+2135:   currentView = mode;
+2136:   document.getElementById('btn-view-table').classList.toggle('active', mode === 'table');
+2137:   document.getElementById('btn-view-grid').classList.toggle('active', mode === 'grid');
+2138:   
+2139:   const main = document.getElementById('mainContent');
+2140:   main.className = 'main view-' + mode;
+2141:   
+2142:   applyFilters();
+2143: }
+2144: 
+2145: /* Bookmarking Logic */
+2146: function toggleFavorite(name, event) {
+2147:   if (event) event.stopPropagation();
+2148:   const idx = favorites.indexOf(name);
+2149:   if (idx > -1) {
+2150:     favorites.splice(idx, 1);
+2151:   } else {
+2152:     favorites.push(name);
+2153:   }
+2154:   localStorage.setItem('cert_bookmarks', JSON.stringify(favorites));
+2155:   applyFilters();
+2156: }
+2157: 
+2158: function toggleFavFilter() {
+2159:   showFavoritesOnly = !showFavoritesOnly;
+2160:   document.getElementById('favFilterToggle').classList.toggle('active', showFavoritesOnly);
+The above content does NOT show the entire file contents. If you need to view any lines of the file which were not shown to complete your task, call this tool again to view those lines.

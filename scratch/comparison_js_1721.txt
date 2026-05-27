@@ -1,0 +1,12 @@
+function toggleComparison(certName, event) {\r\r\r
+11: 11: Line 3387: function updateCompareDrawer() {\r\r\r
+12: 12: Line 3414: function removeCompare(name) {\r\r\r
+13: 13: Line 3419: function clearComparison() {\r\r\r
+14: 14: Line 3424: function openComparisonModal() {\r\r\r
+15: 15: Line 3507: function closeComparisonModal() {\r\r\r
+16: 16: Line 3513: function handleOutsideClickComparison(e) {\r\r\r
+17: 17: Line 3531: function applyFilters() {\r\r\r
+18: 18: Line 3622: function resetAllFilters() {\r\r\r
+19: 19: Line 3656: 
+The above content shows the entire, complete file contents of the requested file.
+"}

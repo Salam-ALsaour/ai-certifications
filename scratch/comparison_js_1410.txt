@@ -1,0 +1,61 @@
+function toggleComparison(certName, event) {\r
+3848:   const cert = DATA.find(c => c.n === certName);\r
+3849:   if (!cert) return;\r
+3850:   \r
+3851:   const isChecked = event.target.checked;\r
+3852:   const idx = comparedCerts.findIndex(c => function applyFilters() {\r
+3853:   const query = document.getElementById('searchInput').value.trim().toLowerCase();\r
+3854:   \r
+3855:   const isFiltered = query || selectedMinPrice > 0 || selectedMaxPrice < 2500 || selectedSupport !== 'all' || activeQuickFilter !== 'all' || selectedProvider !== 'all' || selectedClassification !== 'all' || showFavoritesOnly;\r
+3856:   document.getElementById('resetBtn').style.display = isFiltered ? 'inline-flex' : 'none';\r
+3857:   \r
+3858:   let globalMatches = [];\r
+3859:   \r
+3860:   SECTIONS.forEach((sec, si) => {\r
+3861:     const secId = 'sec-' + si;\r
+3862:   const idx = comparedCerts.findIndex(c => c.n === certName);\r
+3863:   if (isChecked && idx === -1) {\r
+3864:     if (comparedCerts.length >= 3) {\r
+3865:       showToast("يمكنك مقارنة 3 شهادات فقط", "warning");\r
+3866:       event.target.checked = false;\r
+3867:       return;\r
+3868:     }\r
+3869:     comparedCerts.push(cert);\r
+3870
+<truncated 933 bytes>
+plyFilters() {\r
+3888:   const query = document.getElementById('searchInput').value.trim().toLowerCase();\r
+3889:   \r
+3890: \r
+3891:   \r
+3892:   const isFiltered = query || selectedMinPrice > 0 || selectedMaxPrice < 2500 || selectedSupport !== 'all' || activeQuickFilter !== 'all' || selectedProvider !== 'all' || showFavoritesOnly;\r
+3893:   document.getElementById('resetBtn').style.display = isFiltered ? 'inline-flex' : 'none';\r
+3894:   \r
+3895:   let globalMatches = [];\r
+3896:   \r
+3897:   SECTIONS.forEach((sec, si) => {\r
+3898:     const secId = 'sec-' + si;\r
+3899:     const levels = sec.levels;\r
+3900:     \r
+3901:     let rows = DATA.filter(d => {\r
+3902:       let matchLevel = levels.includes(d.l);\r
+3903:       if (activeQuickFilter === 'l1' && d.l !== 'مبتدئ' && d.l !== 'مبتدئ - متوسط') matchLevel = false;\r
+3904:       if (activeQuickFilter === 'l2' && d.l !== 'متوسط') matchLevel = false;\r
+3905:       if (activeQuickFilter === 'l3' && d.l !== 'متقدم') matchLevel = false;\r
+3906:       if (activeQuickFilter === 'sup' && d.s === 'غير مدعومة') matchLevel = false;\r
+3907:       \r
+3908:       const matchSearch = !query || \r
+3909:                           d.n.toLowerCase().includes(query) || \r
+3910:                           d.p.toLowerCase().includes(query) || \r
+3911:                           d.j.toLowerCase().includes(query) ||\r
+3912:                           (d.desc && d.desc.toLowerCase().includes(query));\r
+3913:                           \r
+3914:       let matchCost = true;\r
+3915:       const parsedCost = parseCost(d.c);\r
+3916:       if (parsedCost !== -1) {\r
+3917:         if (parsedCost < selectedMinPrice) matchCost = false;\r
+3918:         if (selectedMaxPrice < 2500 && parsedCost > selectedMaxPrice) matchCost = false;\r
+3919:       } else {\r
+3920:         if (selectedMinPrice > 0) matchCost = false;\r
+The above content does NOT show the entire file contents. If you need to view any lines of the file which were not shown to complete your task, call this tool again to view those lines.
+"}

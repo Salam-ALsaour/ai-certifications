@@ -1,0 +1,42 @@
+=== SEARCHING FOR 'filterByQuick' ===
+Found 1 occurrences:
+Occurrence 1:
+t = 'all';
+  const supPills = document.querySelectorAll('.support-pill');
+  supPills.forEach(p => {
+    p.classList.remove('active');
+    if (p.id === 'sup-all') p.classList.add('active');
+  });
+  
+  filterByQuick('all');
+}
+
+function parseCost(c) {
+  const l = (c||'').toLowerCase();
+  if (l.includes('مجاني') || l.includes('free')) return 0;
+  const m = c.replace(/,/g,'').match(/[\d.]+/);
+  return m ? parseFloat(m[0]) : -1;
+}
+
+function sortRows(rows, key, dir) {
+  return [...rows].sort((a, b) => {
+    let va,
+------------------------------
+
+==================================================
+
+=== SEARCHING FOR 'toggleSupportFilter' ===
+Found 0 occurrences:
+
+==================================================
+
+=== SEARCHING FOR 'toggleClassificationFilter' ===
+Found 0 occurrences:
+
+==================================================
+
+=== SEARCHING FOR 'toggleProviderFilter' ===
+Found 0 occurrences:
+
+==================================================
+

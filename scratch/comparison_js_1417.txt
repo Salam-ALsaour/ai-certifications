@@ -1,0 +1,45 @@
+function toggleComparison(certName, event) {\
+  const cert = DATA.find(c => c.n === certName);\
+  if (!cert) return;\
+  \
+  const isChecked = event.target.checked;\
+  const idx = comparedCerts.findIndex(c => function applyFilters() {\
+  const query = document.getElementById('searchInput').value.trim().toLowerCase();\
+  \
+  const isFiltered = query || selectedMinPrice > 0 || selectedMaxPrice < 2500 || selectedSupport !== 'all' || activeQuickFilter !== 'all' || selectedProvider !== 'all' || selectedClassification !== 'all' || showFavoritesOnly;\
+  document.getElementById('resetBtn').style.display = isFiltered ? 'inline-flex' : 'none';\
+  \
+  let globalMatches = [];\
+  \
+  SECTIONS.forEach((sec, si) => {\
+    const secId = 'sec-' + si;\
+  const idx = comparedCerts.findIndex(c => c.n === certName);\
+  if (isChecked && idx === -1) {\
+    if (comparedCerts.length >= 3) {\
+      showToast(\\"يمكنك مقارنة 3 شهادات فقط\\", \\"warning\\");\
+      event.target.checked = false;\
+      return;\
+    }\
+    comparedCerts.push(cert);\
+  } else if (!isChecked && idx > -1) {\
+    comparedCerts.splice(idx, 1);\
+  }\
+  updateComparisonUI();\
+}\
+\
+/* ══════════════════════════════════════════════\
+   FILTER ENGINE\
+   ══════════════════════════════════════════════ */\
+const LEVEL_ORDER = {'مبتدئ':1,'مبتدئ - متوسط':2,'متوسط':3,'متقدم':4};\
+const SUP_ORDER   = {'محترف + هدف':1,'هدف فقط':2,'محترف فقط':3,'غير مدعومة':4};\
+const SECTIONS = [\
+  {key:'مبتدئ',  levels:['مبتدئ','مبتدئ - متوسط']},\
+  {key:'متوسط',  levels:['متوسط']},\
+  {key:'متقدم',  levels:['متقدم']}\
+];\
+\
+function applyFilters() {\
+  const query = document.getElementById('searchInput').value.trim().toLowerCase();\
+  \
+  const isFiltered = query || selectedM
+<truncated 4504 bytes>","TargetFile":""c:\\\\Users\\\\salam\\\\OneDrive\\\\سطح المكتب\\\\Git_Hub_Repos\\\\AI Professional Certificates\\\\scratch\\\\build_html.py"","toolAction":""Cleaning and updating comparison and filter Javascript"","toolSummary":""Updating Javascript comparison and filter logic in build_html.py""}}]}

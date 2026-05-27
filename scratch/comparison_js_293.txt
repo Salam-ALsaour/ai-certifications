@@ -1,0 +1,8 @@
+function toggleComparison(certName, event) {
+2171:   const cert = DATA.find(c => c.n === certName);
+2172:   if (!cert) return;
+2173:   
+2174:   const isChecked = event.target.checked;
+2175:   const idx = comparedCerts.findIndex(c => c.n === certName);
+The above content does NOT show the entire file contents. If you need to view any lines of the file which were not shown to complete your task, call this tool again to view those lines.
+"}

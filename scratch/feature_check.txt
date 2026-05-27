@@ -1,0 +1,10 @@
+Checking features inside HTML...
+Content Classification CSS ('.class-badge'): FOUND
+Content Classification Sidebar Filter ('تصنيف المحتوى'): FOUND
+Classification Badge JS Function ('getClassificationBadgeHTML'): FOUND
+Table Header 'اسم المرجع' ('اسم المرجع'): FOUND
+Table Header 'التصنيف' ('التصنيف'): FOUND
+Card Classification Badge ('getClassificationBadgeHTML(cert.t)'): FOUND
+Course-specific comparison links ('الكورس (كورسيرا)'): FOUND
+Course-specific modal action buttons ('الذهاب للكورس (كورسيرا)'): FOUND
+Course-specific timeline buttons ('رابط الكورس (كورسيرا)'): FOUND

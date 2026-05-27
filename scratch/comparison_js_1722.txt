@@ -1,0 +1,32 @@
+function toggleComparison\\",\
+    \\"function updateCompareDrawer\\",\
+    \\"function removeCompare\\",\
+    \\"function clearComparison\\",\
+    \\"function openComparisonModal\\",\
+    \\"function closeComparisonModal\\",\
+    \\"function handleOutsideClickComparison\\"\
+]\
+\
+extracted_funcs = {}\
+\
+for line in lines:\
+    try:\
+        step = json.loads(line)\
+        if step.get('type') == 'PLANNER_RESPONSE':\
+            tool_calls = step.get('tool_calls', [])\
+            for call in tool_calls:\
+                if call and call.get('name') in ['write_to_file', 'replace_file_content']:\
+                    args = call.get('arguments', {})\
+                    code_content = args.get('CodeContent', '') or args.get('ReplacementContent', '') or ''\
+                    \
+                    if not code_content:\
+                        continue\
+                        \
+                    for fn in functions_to_find:\
+                        if fn in code_content:\
+                            # Extract the function body from \\"function name(\\" to matching brace.\
+                            # We can search for the function start and extract a chunk that includes its closing brace.\
+                            idx = code_content.find(fn)\
+                            if idx != -1:\
+                                # Simple extraction: l
+<truncated 1400 bytes>","Description":""Extract missing JS function implementations from tool call arguments in transcript"","IsArtifact":"false","Overwrite":"true","TargetFile":""c:\\\\Users\\\\salam\\\\OneDrive\\\\سطح المكتب\\\\Git_Hub_Repos\\\\AI Professional Certificates\\\\scratch\\\\extract_from_write.py"","toolAction":""Writing extract_from_write.py"","toolSummary":""Create new file""}}]}

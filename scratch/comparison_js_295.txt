@@ -1,0 +1,5 @@
+function toggleComparison(certName, event) {
+   const cert = DATA.find(c => c.n === certName);
+[diff_block_end]
+
+Please note that the above snippet only shows the MODIFIED lines from the last change. It shows up to 3 lines of unchanged lines before and after the modified lines. The actual file contents may have many more lines not shown."}

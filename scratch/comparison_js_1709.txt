@@ -1,0 +1,62 @@
+function toggleComparison(certName, event) {\
+2029 function updateCompareDrawer() {\
+2056 function removeCompare(name) {\
+2061 function clearComparison() {\
+2066 function openComparisonModal() {\
+2149 function closeComparisonModal() {\
+2155 function handleOutsideClickComparison(e) {\
+2173 function applyFilters() {\
+2246 function resetAllFilters() {\
+2263 function parseCost(c) {\
+2270 function sortRows(rows, key, dir) {\
+2280 function levelClass(l) {\
+2286 function levelIcon(l) {\
+2292 function levelLabel(l) {\
+2299 function costHTML(c)\r
+6: ------------------------------\r
+7: ============================================================\r
+8: \r
+9: === STEP 156 (Type: RUN_COMMAND) ===\r
+10: Snippet:\r
+11: kdrop-filter: blur(12px);\
+1420 .compare-selected-badges {\
+1471   backdrop-filter: blur(8px);\
+1566   .ctrl-select{min-width:unset}\
+1612       <div class="s-card active-stat" id="stat-all" onclick="filterByQuick(\\'all\\')">\
+1616       <div class="s-card" id="stat-l1" onclick="filterByQuick(\\'l1\\')">\
+1620       <div class="s-card" id="stat-l2" onclick="filterByQuick(\\'l2\\')">\
+1624       <div class="s-car
+<truncated 45283 bytes>
+=\\\\"s-card\\\\" id=\\\\"stat-supported\\\\" onclick=\\\\"filterByQuick(\\'sup\\')\\\\">\\\
+        <div class=\\\\"s-card-num\\\\" style=\\\\"color:#fbbf24\\\\"><span>19</span><i class=\\\\"fa-solid fa-award\\\\"></i></div>\\\
+        <div class=\\\\"s-card-label\\\\">مدعومة بالكامل (هدف / محترف)</div>\\\
+      </div>\\\
+    </div>"', 'TargetFile': '"c:\\\\\\\\Users\\\\\\\\salam\\\\\\\\OneDrive\\\\\\\\سطح المكتب\\\\\\\\Git_Hub_Repos\\\\\\\\AI Professional Certificates\\\\\\\\scratch\\\\\\\\build_html.py"', 'toolAction': '"Add top roadmap trigger card to summary-cards"', 'toolSummary': '"Add top trigger card HTML"'}}]}\r
+231: ------------------------------\r
+232: ============================================================\r
+233: \r
+234: === STEP 913 (Type: VIEW_FILE) ===\r
+235: Snippet:\r
+236: ط بالجهات المانحة.\
+2789:     </p>\
+2790:     \
+2791:     <!-- Interactive Stat Counters -->\
+2792:     <div class="summary-cards">\
+2793:       <div class="s-card active-stat" id="stat-all" onclick="filterByQuick(\\'all\\')">\
+2794:         <div class="s-card-num"><span>46</span><i class="fa-solid fa-folder-open"></i></div>\
+2795:         <div class="s-card-label">إجمالي الشهادات المتاحة</div>\
+2796:       </div>\
+2797:       <div class="s-card" id="stat-l1" onclick="filterByQuick(\\'l1\\')">\
+2798:         <div class="s-card-num" style="color:#2dd4bf"><span>14</span><i class="fa-solid fa-seedling"></i></div>\
+2799:         <div class="s-card-label"><span class="s-card-dot" style="background:#2dd4bf"></span>المستوى المبتدئ</div>\
+2800:       </div>\
+The above content does NOT show the entire file contents\r
+237: ------------------------------\r
+238: Snippet:\r
+239: 6</span><i class="fa-solid fa-folder-open"></i></div>\
+2795:         <div class="s-card-label">إجمالي الشهادات المتاحة</div>\
+2796:       </div>\
+2797:       <div class="s-card" id=
+<truncated 52121 bytes>
+
+NOTE: The output was truncated because it was too long. Use a more targeted query or a smaller range to get the information you need."}

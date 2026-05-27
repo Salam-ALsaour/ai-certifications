@@ -1,0 +1,99 @@
+STEP INDEX: 1760
+TYPE: VIEW_FILE
+--- CONTENT ---
+Created At: 2026-05-27T03:43:13Z
+Completed At: 2026-05-27T03:43:13Z
+File Path: `file:///c:/Users/salam/OneDrive/%D8%B3%D8%B7%D8%AD%20%D8%A7%D9%84%D9%85%D9%83%D8%AA%D8%A8/Git_Hub_Repos/AI%20Professional%20Certificates/scratch/mega_restored_js.js`
+Total Lines: 84
+Total Bytes: 3180
+Showing lines 1 to 84
+The following code has been modified to include a line number before every line, in the format: <line_number>: <original_line>. Please note that any changes targeting the original code should remove the line number, colon, and leading space.
+1:  should remove the line number, colon, and leading space.
+2: 2670:     document.documentElement.classList.add('light');
+3: 2671:     localStorage.setItem('theme', 'light');
+4: 2672:   } else {
+5: 2673:     document.documentElement.classList.add('dark');
+6: 2674:     document.documentElement.classList.remove('light');
+7: 2675:     localStorage.setItem('theme', 'dark');
+8: 2676:   }
+9: 2677:   updateThemeToggleButton();
+10: 2678: }
+11: 2679: 
+12: 2680: function toggleMobileSidebar() {
+13: 2681:   const sidebar = document.getElementById('sidebarFilters');
+14: 2682:   const backdrop = document.getElementById('sidebarBackdrop');
+15: 2683:   if (sidebar && backdrop) {
+16: 2684:     sidebar.classList.toggle('show');
+17: 2685:     backdrop.classList.toggle('show');
+18: 2686:   }
+19: 2687: }
+20: 2688: 
+21: 2689: function changeView(mode) {
+22: 2690:   currentView = mode;
+23: 2691:   const tblBtn = document.getElementById('btn-view-table');
+24: 2692:   const grdBtn = document.getElementById('btn-view-grid');
+25: 2693:   if (tblBtn) tblBtn.classList.toggle('active', mode === 'table');
+26: 2694:   if (grdBtn) grdBtn.classList.toggle('active', mode === 'grid');
+27: 2695:   
+28: 2696:   const main = document.getElementById('mainContent');
+29: 2697:   if (main) main.className = 'main view-' + mode;
+30: 2698:   
+31: 2699:   applyFilters();
+32: 2700: }
+33: 2701: 
+34: 2702: /* Bookmarking Logic */
+35: 2703: function toggleFavorite(name, event) {
+36: 2704:   if
+<truncated 38 bytes>
+ 2705:   const idx = favorites.indexOf(name);
+38: 2706:   if (idx > -1) {
+39: 2707:     favorites.splice(idx, 1);
+40: 2708:   } else {
+41: 2709:     favorites.push(name);
+42: 2710:   }
+43: 2711:   localStorage.setItem('cert_bookmarks', JSON.stringify(favorites));
+44: 2712:   applyFilters();
+45: 2713: }
+46: 2714: 
+47: 2715: function toggleFavFilter() {
+48: 2716:   showFavoritesOnly = !showFavoritesOnly;
+49: 2717:   document.getElementById('favFilterToggle').classList.toggle('active', showFavoritesOnly);
+50: 2718:   applyFilters();
+51: 2719: }
+52: 2720: 
+53: 2721: /* Quick Stats Filter click */
+54: 2722: function filterByQuick(stat) {
+55: 2723:   ['all', 'l1', 'l2', 'l3', 'supported'].forEach(s => {
+56: 2724:     document.getElementById('stat-' + s).classList.remove('active-stat');
+57: 2725:   });
+58: 2726:   
+59: 2727:   activeQuickFilter = stat;
+60: 2728:   const targetId = stat === 'sup' ? 'stat-supported' : 'stat-' + stat;
+61: 2729:   document.getElementById(targetId).classList.add('active-stat');
+62: 2730:   
+63: 2731:   applyFilters();
+64: 2732: }
+65: 2733: 
+66: 2734: function toggleProviderFilter(prov) {
+67: 2735:   selectedProvider = prov;
+68: 2736:   const pills = document.querySelectorAll('.provider-pill');
+69: 2737:   pills.forEach(p => {
+70: 2738:     p.classList.remove('active');
+71: 2739:     if (p.getAttribute('data-prov') === prov) {
+72: 2740:       p.classList.add('active');
+73: 2741:     }
+74: 2742:   });
+75: 2743:   applyFilters();
+76: 2744: }
+77: 2745: 
+78: 2746: function toggleSupportFilter(sup) {
+79: 2747:   selectedSupport = sup;
+80: 2748:   const pills = document.querySelectorAll('.support-pill');
+81: 2749:   pills.forEach(p => {
+82: 2750:     p.classList.remove('active');
+83: The above content does NOT show the entire file contents. If you need to view any lines of the file which were not shown to complete your task, call this tool again to view those lines.
+84: 
+The above content shows the entire, complete file contents of the requested file.
+
+--- TOOL CALLS ---
+[]

@@ -1,0 +1,56 @@
+function renderSection(secId, rows) {
+  const tbody = document.getElementById(secId + '-body');
+  const gridContainer = document.getElementById(secId + '-grid-container');
+  const empty = document.getElementById(secId + '-empty');
+  const tableContainer = document.getElementById(secId + '-table-container');
+  
+  if (!rows.length) {
+    empty.classList.add('show');
+    tableContainer.style.display = 'none';
+    gridContainer.style.display = 'none';
+    return;
+  }
+  empty.classList.remove('show');
+  
+  if (currentView === 'table') {
+    tableContainer.style.display = 'block';
+    gridContainer.style.display = 'none';
+    
+    tbody.innerHTML = '';
+    rows.forEach((cert, idx) => {
+      const tr = document.createElement('tr');
+      const isFav = favorites.includes(cert.n);
+      const isCompared = comparedCerts.some(c => c.n === cert.n);
+      
+      let skillsBadges = '';
+      if (cert.skills && cert.skills.length) {
+        skillsBadges = '<div style="display:flex; gap:6px; flex-wrap:wrap; justify-content:center; direction:rtl; text-align:center">';
+        cert.skills.forEach(sk => {
+          skillsBadges += `<span class="skills-pill" style="font-size:11px; padding:2px 8px; white-space:nowrap">${sk}</span>`;
+        });
+        skillsBadges += '</div>';
+      }
+      
+      tr.innerHTML = `
+        <td class="th-center">
+          <label class="compare-checkbox-label">
+            <input type="checkbox" class="compare-checkbox" data-cert-name="${cert.n}" ${isCompared ? 'checked' : ''} onchange="toggleComparison('${cert.n}', event)">
+          </label>
+        </td>
+        <td class="logo-cell">${getLogoHTML(cert)}</td>
+        <td class="cert-name-cell">
+          <button type="button" class="cert-name-trigger" onclick="openCertModalByName('${cert.n}')">
+            <span class="cert-name">${cert.n}</span>
+            <span class="cert-link-icon">↗</span>
+          </button>
+          ${getProviderSubHTML(cert.p)}
+        </td>
+        <td class="th-center">${getClassificationBadgeHTML(cert.t)}</td>
+        <td class="cost-cell">${costHTML(cert.c)}</td>
+        <td class="validity-cell">${cert.v}</td>
+        <td class="support-cell th-center">${supBadge(cert.s)}</td>
+        <td class="th-center">${skillsBadges}</td>
+        <td class="jobs-cell">${cert.j}</td>
+        <td class="th-center">
+          <button class="fav-btn ${isFav ? 'favorited' : ''}" onclick="toggleFavorite('${cert.n}', event)" aria-label="Bookmark">
+            <i class="${isFav 

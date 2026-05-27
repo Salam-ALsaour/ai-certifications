@@ -1,0 +1,87 @@
+pport === 'محترف') {
+          matchSup = d.s.includes('محترف');
+        } else if (selectedSupport === 'كلاهما') {
+          matchSup = d.s === 'محترف + هدف';
+        } else if (selectedSupport === 'غير مدعومة') {
+          matchSup = d.s === 'غير مدعومة';
+        }
+      }
+      
+      const matchFav = !showFavoritesOnly || favorites.includes(d.n);
+      
+      let matchProv = true;
+      if (selectedProvider !== 'all') {
+        const provLower = d.p.toLowerCase();
+        const selLower = selectedProvider.toLowerCase();
+        if (selLower === 'google') {
+          matchProv = provLower.includes('google');
+        } else if (selLower === 'ibm') {
+          matchProv = provLower.includes('ibm');
+        } else {
+          matchProv = provLower.includes(selLower);
+        }
+      }
+      
+      return matchLevel && matchSearch && matchCost && matchSup && matchFav && matchProv;
+    });
+    
+    const st = sortState[secId] || {key:'name', dir:'asc'};
+    rows = sortRows(rows, st.key, st.dir);
+    
+    globalMatches = globalMatches.concat(rows);
+    
+    renderSection(secId, rows);
+    
+    const countEl = document.getElementById(secId + '-count');
+    if (countEl) countEl.textContent = rows.length + ' شهادة';
+    
+    const secEl = document.getElementById(secId);
+    if (secEl) {
+      secEl.style.display = rows.length === 0 && isFiltered ? 'none' : '';
+    }
+  });
+  
+  filteredListGlobal = globalMatches;
+  const badgeEl = document.getElementById('shownCountBadge');
+  if (badgeEl) {
+    badgeEl.textContent = `عرض ${globalMatches.length} من 46 شهادة`;
+  }
+  updateRoiCalculator();
+}
+
+function resetAllFilters() {
+  document.getElementById('searchInput').value = '';
+  showFavoritesOnly = false;
+  document.getElementById('favFilterToggle').classList.remove('active');
+  
+  selectedMinPrice = 0;
+  selectedMaxPrice = 2500;
+  const minInput = document.getElementById('priceMin');
+  const maxInput = document.getElementById('priceMax');
+  if (minInput && maxInput) {
+    minInput.value = 0;
+    maxInput.value = 2500;
+    document.getElementById('minVal').textContent = '$0';
+    document.getElementById('maxVal').textContent = '$2500+';
+    updateSliderTrack();
+  }
+  
+  selectedProvider = 'all';
+  const pills = document.querySelectorAll('.provider-pill');
+  pills.forEach(p => {
+    p.classList.remove('active');
+    if (p.id === 'prov-all') p.classList.add('active');
+  });
+  
+  selectedSupport = 'all';
+  const supPills = document.querySelectorAll('.support-pill');
+  supPills.forEach(p => {
+    p.classList.remove('active');
+    if (p.id === 'sup-all') p.classList.add('active');
+  });
+  
+  filterByQuick('all');
+}
+
+function parseCost(c) {
+  const l = (c||'').toLowerCase

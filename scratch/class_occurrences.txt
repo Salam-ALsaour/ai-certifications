@@ -1,0 +1,104 @@
+=== OCCURRENCES OF selectedClassification ===
+// 'table' or 'grid'
+let activeQuickFilter = 'all'; // 'all', 'l1', 'l2', 'l3', 'sup'
+let selectedProvider = 'all'; 
+let selectedSupport = 'all';
+let selectedClassification = 'all'; // 'all', 'cert', 'course'
+let selectedMinPrice = 0;
+let selectedMaxPrice = 2500;
+let favorites = JSON.parse(localStorage.getItem('cert_book
+----------------------------------------
+=== OCCURRENCES OF classification-pill ===
+s="filter-section">
+      <span class="filter-section-label">تصنيف المحتوى</span>
+      <div class="vertical-pills-container">
+        <button class="classification-pill active" id="class-all" onclick="toggleClassificationFilter('all')">الكل</button>
+        <button class="classification-pill" id="class-cert" onclick=
+----------------------------------------
+">
+        <button class="classification-pill active" id="class-all" onclick="toggleClassificationFilter('all')">الكل</button>
+        <button class="classification-pill" id="class-cert" onclick="toggleClassificationFilter('cert')">الشهادات المهنية الاحترافية (اختبار)</button>
+        <button class="classification-pil
+----------------------------------------
+lassification-pill" id="class-cert" onclick="toggleClassificationFilter('cert')">الشهادات المهنية الاحترافية (اختبار)</button>
+        <button class="classification-pill" id="class-course" onclick="toggleClassificationFilter('course')">الكورسات التدريبية المقترحة (إتمام)</button>
+      </div>
+    </div>
+
+    <!-- Util
+----------------------------------------
+=== OCCURRENCES OF class- ===
+or);border:1px solid var(--lm-border)}
+.lvl-dot{width:6px;height:6px;border-radius:50%;background:currentColor}
+
+/* Content Classification Badges */
+.class-badge{
+  display:inline-flex;align-items:center;gap:6px;
+  padding:4px 10px;border-radius:6px;
+  font-size:11px;font-weight:700;white-space:nowrap;
+  
+----------------------------------------
+
+  padding:4px 10px;border-radius:6px;
+  font-size:11px;font-weight:700;white-space:nowrap;
+  font-family:'Almarai',sans-serif;
+  margin-top: 6px;
+}
+.class-badge.cert{background:rgba(217,119,6,0.08);color:#d97706;border:1px solid rgba(217,119,6,0.2)}
+.class-badge.course{background:rgba(16,185,129,0.08);co
+----------------------------------------
+ily:'Almarai',sans-serif;
+  margin-top: 6px;
+}
+.class-badge.cert{background:rgba(217,119,6,0.08);color:#d97706;border:1px solid rgba(217,119,6,0.2)}
+.class-badge.course{background:rgba(16,185,129,0.08);color:#10b981;border:1px solid rgba(16,185,129,0.2)}
+
+html.dark .class-badge.cert{background:rgba(251,19
+----------------------------------------
+:1px solid rgba(217,119,6,0.2)}
+.class-badge.course{background:rgba(16,185,129,0.08);color:#10b981;border:1px solid rgba(16,185,129,0.2)}
+
+html.dark .class-badge.cert{background:rgba(251,191,36,0.1);color:#fbbf24;border-color:rgba(251,191,36,0.2)}
+html.dark .class-badge.course{background:rgba(52,211,153,0
+----------------------------------------
+ solid rgba(16,185,129,0.2)}
+
+html.dark .class-badge.cert{background:rgba(251,191,36,0.1);color:#fbbf24;border-color:rgba(251,191,36,0.2)}
+html.dark .class-badge.course{background:rgba(52,211,153,0.1);color:#34d399;border-color:rgba(52,211,153,0.2)}
+
+.cost-cell{white-space:nowrap;font-variant-numeric:tabu
+----------------------------------------
+class="filter-section-label">تصنيف المحتوى</span>
+      <div class="vertical-pills-container">
+        <button class="classification-pill active" id="class-all" onclick="toggleClassificationFilter('all')">الكل</button>
+        <button class="classification-pill" id="class-cert" onclick="toggleClassificati
+----------------------------------------
+"classification-pill active" id="class-all" onclick="toggleClassificationFilter('all')">الكل</button>
+        <button class="classification-pill" id="class-cert" onclick="toggleClassificationFilter('cert')">الشهادات المهنية الاحترافية (اختبار)</button>
+        <button class="classification-pill" id="class
+----------------------------------------
+lass-cert" onclick="toggleClassificationFilter('cert')">الشهادات المهنية الاحترافية (اختبار)</button>
+        <button class="classification-pill" id="class-course" onclick="toggleClassificationFilter('course')">الكورسات التدريبية المقترحة (إتمام)</button>
+      </div>
+    </div>
+
+    <!-- Utilities Sectio
+----------------------------------------
+class="fa-solid fa-building"></i>${provider}</div>`;
+}
+
+function getClassificationBadgeHTML(type) {
+  if (type === 'cert') {
+    return `<span class="class-badge cert"><i class="fa-solid fa-award"></i> شهادة مهنية احترافية</span>`;
+  }
+  return `<span class="class-badge course"><i class="fa-solid fa-book-
+----------------------------------------
+e === 'cert') {
+    return `<span class="class-badge cert"><i class="fa-solid fa-award"></i> شهادة مهنية احترافية</span>`;
+  }
+  return `<span class="class-badge course"><i class="fa-solid fa-book-open"></i> كورس مهني ينصح به</span>`;
+}
+
+/* ══════════════════════════════════════════════
+   STATE & CONTROL
+----------------------------------------

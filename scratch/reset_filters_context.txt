@@ -1,0 +1,30 @@
+4896:   filteredListGlobal = globalMatches;
+4897:   const badgeEl = document.getElementById('shownCountBadge');
+4898:   if (badgeEl) {
+4899:     badgeEl.textContent = `عرض ${globalMatches.length} من 46 شهادة`;
+4900:   }
+4901:   updateRoiCalculator();
+4902: }
+4903: 
+4904: function resetAllFilters() {
+4905:   document.getElementById('searchInput').value = '';
+4906:   showFavoritesOnly = false;
+4907:   document.getElementById('favFilterToggle').classList.remove('active');
+4908:   
+4909:   selectedMinPrice = 0;
+4910:   selectedMaxPrice = 2500;
+4911:   const minInput = document.getElementById('priceMin');
+4912:   const maxInput = document.getElementById('priceMax');
+4913:   if (minInput && maxInput) {
+4914:     minInput.value = 0;
+4915:     maxInput.value = 2500;
+4916:     document.getElementById('minVal').textContent = '$0';
+4917:     document.getElementById('maxVal').textContent = '$2500+';
+4918:     updateSliderTrack();
+4919:   }
+4920:   
+4921:   selectedProvider = 'all';
+4922:   const pills = document.querySelectorAll('.provider-pill');
+4923:   pills.forEach(p => {
+4924:     p.classList.remove('active');
+4925:     if (p.id === 'prov-all') p.classList.add('active');

@@ -1,0 +1,56 @@
+function toggleComparison(certName, event) {
+2436:   const cert = DATA.find(c => c.n === certName);
+2437:   if (!cert) return;
+2438:   
+2439:   const i
+<truncated 34011 bytes>
+t');
+3154:   content.innerHTML = getCertModalContentHTML(cert);
+3155:   
+3156:   const modal = document.getElementById('certModal');
+3157:   modal.classList.add('show');
+3158:   modal.setAttribute('aria-hidden', 'false');
+3159: }
+3160: 
+3161: function closeCertModal() {
+3162:   const modal = document.getElementById('certModal');
+3163:   modal.classList.remove('show');
+3164:   modal.setAttribute('aria-hidden', 'true');
+3165: }
+3166: 
+3167: function handleOutsideClickModal(e) {
+3168:   const modal = document.getElementById('certModal');
+3169:   if (e.target === modal) {
+3170:     closeCertModal();
+3171:   }
+3172: }
+3173: 
+3174: function switchModalTab(tabId) {
+3175:   document.querySelectorAll('.modal-tab-btn').forEach(btn => btn.classList.remove('active'));
+3176:   const activeBtn = document.getElementById('tab-' + tabId);
+3177:   if (activeBtn) activeBtn.classList.add('active');
+3178:   
+3179:   document.querySelectorAll('.modal-tab-content').forEach(content => content.classList.remove('active'));
+3180:   const activeContent = document.getElementById('content-' + tabId);
+3181:   if (activeContent) activeContent.classList.add('active');
+3182: }
+3183: 
+3184: function navigateModal(direction) {
+3185:   if (filteredListGlobal.length === 0 || activeCertIndex === -1) return;
+3186:   
+3187:   let newIndex = activeCertIndex + direction;
+3188:   if (newIndex < 0) newIndex = filteredListGlobal.length - 1;
+3189:   if (newIndex >= filteredListGlobal.length) newIndex = 0;
+3190:   
+3191:   activeCertIndex = newIndex;
+3192:   const nextCert = filteredListGlobal[newIndex];
+3193:   
+3194:   const content = document.getElementById('certModalContent');
+3195:   content.innerHTML = getCertModalContentHTML(nextCert);
+3196: }
+3197: 
+3198: document.addEventListener('keydown', (event) => {
+3199:   if (event.key === 'Escape') {
+3200:     closeCertModal();
+The above content does NOT show the entire file contents. If you need to view any lines of the file which were not shown to complete your task, call this tool again to view those lines.
+"}

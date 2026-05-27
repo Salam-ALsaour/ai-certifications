@@ -1,0 +1,690 @@
+=== RESTORED DEFINITION FOR: function toggleFavorite ===
+function toggleFavorite(name, event) {
+Line 3272: function toggleFavFilter() {
+Line 3279: function filterByQuick(stat) {
+Line 3291: function toggleProviderFilter(prov) {
+Line 3303: function toggleSupportFilter(sup) {
+Line 3315: function controlMinSlider() {
+Line 3332: function controlMaxSlider() {
+Line 3349: function updateSliderTrack() {
+Line 3366: function toggleComparison(certName, event) {
+Line 3387: function updateCompareDrawer() {
+Line 3414: function removeCompare(name) {
+Line 3419: function clearComparison() {
+Line 3424: function openComparisonModal() {
+Line 3507: function closeComparisonModal() {
+Line 3513: function handleOutsideClickComparison(e) {
+Line 3531: function applyFilters() {
+Line 3622: function resetAllFilters() {
+Line 3656: function parseCost(c) {
+Line 3663: function sortRows(rows, key, dir) {
+Line 3673: function levelClass(l) {
+Line 3679: function levelIcon(l) {
+Line 3685: function levelLabel(l) {
+Line 3692: function costHTML(c) {
+Line 3699: function supBadge(s) {
+Line 3709: function buildSections() {
+Line 3774: function renderSection(secId, rows) {
+Line 3919: function sortSection(secId, key) {
+Line 3943: function getCertModalContentHTML(cert) {
+Line 4081: function openCertModalByName(name) {
+Line 4095: function closeCertModal() {
+Line 41
+<truncated 1406 bytes>
+ggleFavorite(name, event) {
+Line 4320: function toggleFavFilter() {
+Line 4327: function filterByQuick(stat) {
+Line 4339: function toggleProviderFilter(prov) {
+Line 4351: function toggleSupportFilter(sup) {
+Line 4363: function controlMinSlider() {
+Line 4380: function controlMaxSlider() {
+Line 4397: function updateSliderTrack() {
+Line 4414: function toggleComparison(certName, event) {
+Line 4435: function updateCompareDrawer() {
+Line 4462: function removeCompare(name) {
+Line 4467: function clearComparison() {
+Line 4472: function openComparisonModal() {
+Line 4555: function closeComparisonModal() {
+Line 4561: function handleOutsideClickComparison(e) {
+Line 4579: function applyFilters() {
+Line 4670: function resetAllFilters() {
+Line 4704: function parseCost(c) {
+Line 4711: function sortRows(rows, key, dir) {
+Line 4721: function levelClass(l) {
+Line 4727: function levelIcon(l) {
+Line 4733: function levelLabel(l) {
+Line 4740: function costHTML(c) {
+Line 4747: function supBadge(s) {
+Line 4757: function buildSections() {
+Line 4822: function renderSection(secId, rows) {
+Line 4967: function sortSection(secId, key) {
+Line 4991: functio
+============================================================
+
+=== RESTORED DEFINITION FOR: function toggleFavFilter ===
+function toggleFavFilter() {
+Line 3279: function filterByQuick(stat) {
+Line 3291: function toggleProviderFilter(prov) {
+Line 3303: function toggleSupportFilter(sup) {
+Line 3315: function controlMinSlider() {
+Line 3332: function controlMaxSlider() {
+Line 3349: function updateSliderTrack() {
+Line 3366: function toggleComparison(certName, event) {
+Line 3387: function updateCompareDrawer() {
+Line 3414: function removeCompare(name) {
+Line 3419: function clearComparison() {
+Line 3424: function openComparisonModal() {
+Line 3507: function closeComparisonModal() {
+Line 3513: function handleOutsideClickComparison(e) {
+Line 3531: function applyFilters() {
+Line 3622: function resetAllFilters() {
+Line 3656: function parseCost(c) {
+Line 3663: function sortRows(rows, key, dir) {
+Line 3673: function levelClass(l) {
+Line 3679: function levelIcon(l) {
+Line 3685: function levelLabel(l) {
+Line 3692: function costHTML(c) {
+Line 3699: function supBadge(s) {
+Line 3709: function buildSections() {
+Line 3774: function renderSection(secId, rows) {
+Line 3919: function sortSection(secId, key) {
+Line 3943: function getCertModalContentHTML(cert) {
+Line 4081: function openCertModalByName(name) {
+Line 4095: function closeCertModal() {
+Line 41
+<truncated 1406 bytes>
+ggleFavorite(name, event) {
+Line 4320: function toggleFavFilter() {
+Line 4327: function filterByQuick(stat) {
+Line 4339: function toggleProviderFilter(prov) {
+Line 4351: function toggleSupportFilter(sup) {
+Line 4363: function controlMinSlider() {
+Line 4380: function controlMaxSlider() {
+Line 4397: function updateSliderTrack() {
+Line 4414: function toggleComparison(certName, event) {
+Line 4435: function updateCompareDrawer() {
+Line 4462: function removeCompare(name) {
+Line 4467: function clearComparison() {
+Line 4472: function openComparisonModal() {
+Line 4555: function closeComparisonModal() {
+Line 4561: function handleOutsideClickComparison(e) {
+Line 4579: function applyFilters() {
+Line 4670: function resetAllFilters() {
+Line 4704: function parseCost(c) {
+Line 4711: function sortRows(rows, key, dir) {
+Line 4721: function levelClass(l) {
+Line 4727: function levelIcon(l) {
+Line 4733: function levelLabel(l) {
+Line 4740: function costHTML(c) {
+Line 4747: function supBadge(s) {
+Line 4757: function buildSections() {
+Line 4822: function renderSection(secId, rows) {
+Line 4967: function sortSection(secId, key) {
+Line 4991: function getCertModalContentHTML(cert) {
+Line 5129: funct
+============================================================
+
+=== RESTORED DEFINITION FOR: function filterByQuick ===
+function filterByQuick(stat) {
+Line 3291: function toggleProviderFilter(prov) {
+Line 3303: function toggleSupportFilter(sup) {
+Line 3315: function controlMinSlider() {
+Line 3332: function controlMaxSlider() {
+Line 3349: function updateSliderTrack() {
+Line 3366: function toggleComparison(certName, event) {
+Line 3387: function updateCompareDrawer() {
+Line 3414: function removeCompare(name) {
+Line 3419: function clearComparison() {
+Line 3424: function openComparisonModal() {
+Line 3507: function closeComparisonModal() {
+Line 3513: function handleOutsideClickComparison(e) {
+Line 3531: function applyFilters() {
+Line 3622: function resetAllFilters() {
+Line 3656: function parseCost(c) {
+Line 3663: function sortRows(rows, key, dir) {
+Line 3673: function levelClass(l) {
+Line 3679: function levelIcon(l) {
+Line 3685: function levelLabel(l) {
+Line 3692: function costHTML(c) {
+Line 3699: function supBadge(s) {
+Line 3709: function buildSections() {
+Line 3774: function renderSection(secId, rows) {
+Line 3919: function sortSection(secId, key) {
+Line 3943: function getCertModalContentHTML(cert) {
+Line 4081: function openCertModalByName(name) {
+Line 4095: function closeCertModal() {
+Line 41
+<truncated 1406 bytes>
+ggleFavorite(name, event) {
+Line 4320: function toggleFavFilter() {
+Line 4327: function filterByQuick(stat) {
+Line 4339: function toggleProviderFilter(prov) {
+Line 4351: function toggleSupportFilter(sup) {
+Line 4363: function controlMinSlider() {
+Line 4380: function controlMaxSlider() {
+Line 4397: function updateSliderTrack() {
+Line 4414: function toggleComparison(certName, event) {
+Line 4435: function updateCompareDrawer() {
+Line 4462: function removeCompare(name) {
+Line 4467: function clearComparison() {
+Line 4472: function openComparisonModal() {
+Line 4555: function closeComparisonModal() {
+Line 4561: function handleOutsideClickComparison(e) {
+Line 4579: function applyFilters() {
+Line 4670: function resetAllFilters() {
+Line 4704: function parseCost(c) {
+Line 4711: function sortRows(rows, key, dir) {
+Line 4721: function levelClass(l) {
+Line 4727: function levelIcon(l) {
+Line 4733: function levelLabel(l) {
+Line 4740: function costHTML(c) {
+Line 4747: function supBadge(s) {
+Line 4757: function buildSections() {
+Line 4822: function renderSection(secId, rows) {
+Line 4967: function sortSection(secId, key) {
+Line 4991: function getCertModalContentHTML(cert) {
+Line 5129: function openCertModalByName(name) {
+Line 514
+============================================================
+
+=== RESTORED DEFINITION FOR: function toggleProviderFilter ===
+function toggleProviderFilter(prov) {
+Line 3303: function toggleSupportFilter(sup) {
+Line 3315: function controlMinSlider() {
+Line 3332: function controlMaxSlider() {
+Line 3349: function updateSliderTrack() {
+Line 3366: function toggleComparison(certName, event) {
+Line 3387: function updateCompareDrawer() {
+Line 3414: function removeCompare(name) {
+Line 3419: function clearComparison() {
+Line 3424: function openComparisonModal() {
+Line 3507: function closeComparisonModal() {
+Line 3513: function handleOutsideClickComparison(e) {
+Line 3531: function applyFilters() {
+Line 3622: function resetAllFilters() {
+Line 3656: function parseCost(c) {
+Line 3663: function sortRows(rows, key, dir) {
+Line 3673: function levelClass(l) {
+Line 3679: function levelIcon(l) {
+Line 3685: function levelLabel(l) {
+Line 3692: function costHTML(c) {
+Line 3699: function supBadge(s) {
+Line 3709: function buildSections() {
+Line 3774: function renderSection(secId, rows) {
+Line 3919: function sortSection(secId, key) {
+Line 3943: function getCertModalContentHTML(cert) {
+Line 4081: function openCertModalByName(name) {
+Line 4095: function closeCertModal() {
+Line 41
+<truncated 1406 bytes>
+ggleFavorite(name, event) {
+Line 4320: function toggleFavFilter() {
+Line 4327: function filterByQuick(stat) {
+Line 4339: function toggleProviderFilter(prov) {
+Line 4351: function toggleSupportFilter(sup) {
+Line 4363: function controlMinSlider() {
+Line 4380: function controlMaxSlider() {
+Line 4397: function updateSliderTrack() {
+Line 4414: function toggleComparison(certName, event) {
+Line 4435: function updateCompareDrawer() {
+Line 4462: function removeCompare(name) {
+Line 4467: function clearComparison() {
+Line 4472: function openComparisonModal() {
+Line 4555: function closeComparisonModal() {
+Line 4561: function handleOutsideClickComparison(e) {
+Line 4579: function applyFilters() {
+Line 4670: function resetAllFilters() {
+Line 4704: function parseCost(c) {
+Line 4711: function sortRows(rows, key, dir) {
+Line 4721: function levelClass(l) {
+Line 4727: function levelIcon(l) {
+Line 4733: function levelLabel(l) {
+Line 4740: function costHTML(c) {
+Line 4747: function supBadge(s) {
+Line 4757: function buildSections() {
+Line 4822: function renderSection(secId, rows) {
+Line 4967: function sortSection(secId, key) {
+Line 4991: function getCertModalContentHTML(cert) {
+Line 5129: function openCertModalByName(name) {
+Line 5143: function closeCertModal() {
+Line 5149: 
+============================================================
+
+=== RESTORED DEFINITION FOR: function toggleComparison ===
+function toggleComparison(certName, event) {
+Line 3387: function updateCompareDrawer() {
+Line 3414: function removeCompare(name) {
+Line 3419: function clearComparison() {
+Line 3424: function openComparisonModal() {
+Line 3507: function closeComparisonModal() {
+Line 3513: function handleOutsideClickComparison(e) {
+Line 3531: function applyFilters() {
+Line 3622: function resetAllFilters() {
+Line 3656: function parseCost(c) {
+Line 3663: function sortRows(rows, key, dir) {
+Line 3673: function levelClass(l) {
+Line 3679: function levelIcon(l) {
+Line 3685: function levelLabel(l) {
+Line 3692: function costHTML(c) {
+Line 3699: function supBadge(s) {
+Line 3709: function buildSections() {
+Line 3774: function renderSection(secId, rows) {
+Line 3919: function sortSection(secId, key) {
+Line 3943: function getCertModalContentHTML(cert) {
+Line 4081: function openCertModalByName(name) {
+Line 4095: function closeCertModal() {
+Line 41
+<truncated 1406 bytes>
+ggleFavorite(name, event) {
+Line 4320: function toggleFavFilter() {
+Line 4327: function filterByQuick(stat) {
+Line 4339: function toggleProviderFilter(prov) {
+Line 4351: function toggleSupportFilter(sup) {
+Line 4363: function controlMinSlider() {
+Line 4380: function controlMaxSlider() {
+Line 4397: function updateSliderTrack() {
+Line 4414: function toggleComparison(certName, event) {
+Line 4435: function updateCompareDrawer() {
+Line 4462: function removeCompare(name) {
+Line 4467: function clearComparison() {
+Line 4472: function openComparisonModal() {
+Line 4555: function closeComparisonModal() {
+Line 4561: function handleOutsideClickComparison(e) {
+Line 4579: function applyFilters() {
+Line 4670: function resetAllFilters() {
+Line 4704: function parseCost(c) {
+Line 4711: function sortRows(rows, key, dir) {
+Line 4721: function levelClass(l) {
+Line 4727: function levelIcon(l) {
+Line 4733: function levelLabel(l) {
+Line 4740: function costHTML(c) {
+Line 4747: function supBadge(s) {
+Line 4757: function buildSections() {
+Line 4822: function renderSection(secId, rows) {
+Line 4967: function sortSection(secId, key) {
+Line 4991: function getCertModalContentHTML(cert) {
+Line 5129: function openCertModalByName(name) {
+Line 5143: function closeCertModal() {
+Line 5149: function handleOutsideClickModal(e) {
+Line 5156: function switchModalTab(tabId) {
+Line 5166: function navigateModal(direction) {
+Line 5196: function toggleUnivSupport(event) {
+Line 5202: function parseDurationToHours(d) {
+============================================================
+
+=== RESTORED DEFINITION FOR: function updateCompareDrawer ===
+function updateCompareDrawer() {
+Line 3414: function removeCompare(name) {
+Line 3419: function clearComparison() {
+Line 3424: function openComparisonModal() {
+Line 3507: function closeComparisonModal() {
+Line 3513: function handleOutsideClickComparison(e) {
+Line 3531: function applyFilters() {
+Line 3622: function resetAllFilters() {
+Line 3656: function parseCost(c) {
+Line 3663: function sortRows(rows, key, dir) {
+Line 3673: function levelClass(l) {
+Line 3679: function levelIcon(l) {
+Line 3685: function levelLabel(l) {
+Line 3692: function costHTML(c) {
+Line 3699: function supBadge(s) {
+Line 3709: function buildSections() {
+Line 3774: function renderSection(secId, rows) {
+Line 3919: function sortSection(secId, key) {
+Line 3943: function getCertModalContentHTML(cert) {
+Line 4081: function openCertModalByName(name) {
+Line 4095: function closeCertModal() {
+Line 41
+<truncated 1406 bytes>
+ggleFavorite(name, event) {
+Line 4320: function toggleFavFilter() {
+Line 4327: function filterByQuick(stat) {
+Line 4339: function toggleProviderFilter(prov) {
+Line 4351: function toggleSupportFilter(sup) {
+Line 4363: function controlMinSlider() {
+Line 4380: function controlMaxSlider() {
+Line 4397: function updateSliderTrack() {
+Line 4414: function toggleComparison(certName, event) {
+Line 4435: function updateCompareDrawer() {
+Line 4462: function removeCompare(name) {
+Line 4467: function clearComparison() {
+Line 4472: function openComparisonModal() {
+Line 4555: function closeComparisonModal() {
+Line 4561: function handleOutsideClickComparison(e) {
+Line 4579: function applyFilters() {
+Line 4670: function resetAllFilters() {
+Line 4704: function parseCost(c) {
+Line 4711: function sortRows(rows, key, dir) {
+Line 4721: function levelClass(l) {
+Line 4727: function levelIcon(l) {
+Line 4733: function levelLabel(l) {
+Line 4740: function costHTML(c) {
+Line 4747: function supBadge(s) {
+Line 4757: function buildSections() {
+Line 4822: function renderSection(secId, rows) {
+Line 4967: function sortSection(secId, key) {
+Line 4991: function getCertModalContentHTML(cert) {
+Line 5129: function openCertModalByName(name) {
+Line 5143: function closeCertModal() {
+Line 5149: function handleOutsideClickModal(e) {
+Line 5156: function switchModalTab(tabId) {
+Line 5166: function navigateModal(direction) {
+Line 5196: function toggleUnivSupport(event) {
+Line 5202: function parseDurationToHours(d) {
+Line 5212: function updateRoiCalculator() {
+Line 5419:
+============================================================
+
+=== RESTORED DEFINITION FOR: function removeCompare ===
+function removeCompare(name) {
+Line 3419: function clearComparison() {
+Line 3424: function openComparisonModal() {
+Line 3507: function closeComparisonModal() {
+Line 3513: function handleOutsideClickComparison(e) {
+Line 3531: function applyFilters() {
+Line 3622: function resetAllFilters() {
+Line 3656: function parseCost(c) {
+Line 3663: function sortRows(rows, key, dir) {
+Line 3673: function levelClass(l) {
+Line 3679: function levelIcon(l) {
+Line 3685: function levelLabel(l) {
+Line 3692: function costHTML(c) {
+Line 3699: function supBadge(s) {
+Line 3709: function buildSections() {
+Line 3774: function renderSection(secId, rows) {
+Line 3919: function sortSection(secId, key) {
+Line 3943: function getCertModalContentHTML(cert) {
+Line 4081: function openCertModalByName(name) {
+Line 4095: function closeCertModal() {
+Line 41
+<truncated 1406 bytes>
+ggleFavorite(name, event) {
+Line 4320: function toggleFavFilter() {
+Line 4327: function filterByQuick(stat) {
+Line 4339: function toggleProviderFilter(prov) {
+Line 4351: function toggleSupportFilter(sup) {
+Line 4363: function controlMinSlider() {
+Line 4380: function controlMaxSlider() {
+Line 4397: function updateSliderTrack() {
+Line 4414: function toggleComparison(certName, event) {
+Line 4435: function updateCompareDrawer() {
+Line 4462: function removeCompare(name) {
+Line 4467: function clearComparison() {
+Line 4472: function openComparisonModal() {
+Line 4555: function closeComparisonModal() {
+Line 4561: function handleOutsideClickComparison(e) {
+Line 4579: function applyFilters() {
+Line 4670: function resetAllFilters() {
+Line 4704: function parseCost(c) {
+Line 4711: function sortRows(rows, key, dir) {
+Line 4721: function levelClass(l) {
+Line 4727: function levelIcon(l) {
+Line 4733: function levelLabel(l) {
+Line 4740: function costHTML(c) {
+Line 4747: function supBadge(s) {
+Line 4757: function buildSections() {
+Line 4822: function renderSection(secId, rows) {
+Line 4967: function sortSection(secId, key) {
+Line 4991: function getCertModalContentHTML(cert) {
+Line 5129: function openCertModalByName(name) {
+Line 5143: function closeCertModal() {
+Line 5149: function handleOutsideClickModal(e) {
+Line 5156: function switchModalTab(tabId) {
+Line 5166: function navigateModal(direction) {
+Line 5196: function toggleUnivSupport(event) {
+Line 5202: function parseDurationToHours(d) {
+Line 5212: function updateRoiCalculator() {
+Line 5419: function showRoadmapsPage() {
+Line 5438: fu
+============================================================
+
+=== RESTORED DEFINITION FOR: function clearComparison ===
+function clearComparison() {
+Line 3424: function openComparisonModal() {
+Line 3507: function closeComparisonModal() {
+Line 3513: function handleOutsideClickComparison(e) {
+Line 3531: function applyFilters() {
+Line 3622: function resetAllFilters() {
+Line 3656: function parseCost(c) {
+Line 3663: function sortRows(rows, key, dir) {
+Line 3673: function levelClass(l) {
+Line 3679: function levelIcon(l) {
+Line 3685: function levelLabel(l) {
+Line 3692: function costHTML(c) {
+Line 3699: function supBadge(s) {
+Line 3709: function buildSections() {
+Line 3774: function renderSection(secId, rows) {
+Line 3919: function sortSection(secId, key) {
+Line 3943: function getCertModalContentHTML(cert) {
+Line 4081: function openCertModalByName(name) {
+Line 4095: function closeCertModal() {
+Line 41
+<truncated 1406 bytes>
+ggleFavorite(name, event) {
+Line 4320: function toggleFavFilter() {
+Line 4327: function filterByQuick(stat) {
+Line 4339: function toggleProviderFilter(prov) {
+Line 4351: function toggleSupportFilter(sup) {
+Line 4363: function controlMinSlider() {
+Line 4380: function controlMaxSlider() {
+Line 4397: function updateSliderTrack() {
+Line 4414: function toggleComparison(certName, event) {
+Line 4435: function updateCompareDrawer() {
+Line 4462: function removeCompare(name) {
+Line 4467: function clearComparison() {
+Line 4472: function openComparisonModal() {
+Line 4555: function closeComparisonModal() {
+Line 4561: function handleOutsideClickComparison(e) {
+Line 4579: function applyFilters() {
+Line 4670: function resetAllFilters() {
+Line 4704: function parseCost(c) {
+Line 4711: function sortRows(rows, key, dir) {
+Line 4721: function levelClass(l) {
+Line 4727: function levelIcon(l) {
+Line 4733: function levelLabel(l) {
+Line 4740: function costHTML(c) {
+Line 4747: function supBadge(s) {
+Line 4757: function buildSections() {
+Line 4822: function renderSection(secId, rows) {
+Line 4967: function sortSection(secId, key) {
+Line 4991: function getCertModalContentHTML(cert) {
+Line 5129: function openCertModalByName(name) {
+Line 5143: function closeCertModal() {
+Line 5149: function handleOutsideClickModal(e) {
+Line 5156: function switchModalTab(tabId) {
+Line 5166: function navigateModal(direction) {
+Line 5196: function toggleUnivSupport(event) {
+Line 5202: function parseDurationToHours(d) {
+Line 5212: function updateRoiCalculator() {
+Line 5419: function showRoadmapsPage() {
+Line 5438: function hideRoadmapsPage() {
+Line 5454: fun
+============================================================
+
+=== RESTORED DEFINITION FOR: function openComparisonModal ===
+function openComparisonModal() {
+Line 3507: function closeComparisonModal() {
+Line 3513: function handleOutsideClickComparison(e) {
+Line 3531: function applyFilters() {
+Line 3622: function resetAllFilters() {
+Line 3656: function parseCost(c) {
+Line 3663: function sortRows(rows, key, dir) {
+Line 3673: function levelClass(l) {
+Line 3679: function levelIcon(l) {
+Line 3685: function levelLabel(l) {
+Line 3692: function costHTML(c) {
+Line 3699: function supBadge(s) {
+Line 3709: function buildSections() {
+Line 3774: function renderSection(secId, rows) {
+Line 3919: function sortSection(secId, key) {
+Line 3943: function getCertModalContentHTML(cert) {
+Line 4081: function openCertModalByName(name) {
+Line 4095: function closeCertModal() {
+Line 41
+<truncated 1406 bytes>
+ggleFavorite(name, event) {
+Line 4320: function toggleFavFilter() {
+Line 4327: function filterByQuick(stat) {
+Line 4339: function toggleProviderFilter(prov) {
+Line 4351: function toggleSupportFilter(sup) {
+Line 4363: function controlMinSlider() {
+Line 4380: function controlMaxSlider() {
+Line 4397: function updateSliderTrack() {
+Line 4414: function toggleComparison(certName, event) {
+Line 4435: function updateCompareDrawer() {
+Line 4462: function removeCompare(name) {
+Line 4467: function clearComparison() {
+Line 4472: function openComparisonModal() {
+Line 4555: function closeComparisonModal() {
+Line 4561: function handleOutsideClickComparison(e) {
+Line 4579: function applyFilters() {
+Line 4670: function resetAllFilters() {
+Line 4704: function parseCost(c) {
+Line 4711: function sortRows(rows, key, dir) {
+Line 4721: function levelClass(l) {
+Line 4727: function levelIcon(l) {
+Line 4733: function levelLabel(l) {
+Line 4740: function costHTML(c) {
+Line 4747: function supBadge(s) {
+Line 4757: function buildSections() {
+Line 4822: function renderSection(secId, rows) {
+Line 4967: function sortSection(secId, key) {
+Line 4991: function getCertModalContentHTML(cert) {
+Line 5129: function openCertModalByName(name) {
+Line 5143: function closeCertModal() {
+Line 5149: function handleOutsideClickModal(e) {
+Line 5156: function switchModalTab(tabId) {
+Line 5166: function navigateModal(direction) {
+Line 5196: function toggleUnivSupport(event) {
+Line 5202: function parseDurationToHours(d) {
+Line 5212: function updateRoiCalculator() {
+Line 5419: function showRoadmapsPage() {
+Line 5438: function hideRoadmapsPage() {
+Line 5454: function switchRoadmapPageTab(tabIdx) {
+Lin
+============================================================
+
+=== RESTORED DEFINITION FOR: function closeComparisonModal ===
+function closeComparisonModal() {
+Line 3513: function handleOutsideClickComparison(e) {
+Line 3531: function applyFilters() {
+Line 3622: function resetAllFilters() {
+Line 3656: function parseCost(c) {
+Line 3663: function sortRows(rows, key, dir) {
+Line 3673: function levelClass(l) {
+Line 3679: function levelIcon(l) {
+Line 3685: function levelLabel(l) {
+Line 3692: function costHTML(c) {
+Line 3699: function supBadge(s) {
+Line 3709: function buildSections() {
+Line 3774: function renderSection(secId, rows) {
+Line 3919: function sortSection(secId, key) {
+Line 3943: function getCertModalContentHTML(cert) {
+Line 4081: function openCertModalByName(name) {
+Line 4095: function closeCertModal() {
+Line 41
+<truncated 1406 bytes>
+ggleFavorite(name, event) {
+Line 4320: function toggleFavFilter() {
+Line 4327: function filterByQuick(stat) {
+Line 4339: function toggleProviderFilter(prov) {
+Line 4351: function toggleSupportFilter(sup) {
+Line 4363: function controlMinSlider() {
+Line 4380: function controlMaxSlider() {
+Line 4397: function updateSliderTrack() {
+Line 4414: function toggleComparison(certName, event) {
+Line 4435: function updateCompareDrawer() {
+Line 4462: function removeCompare(name) {
+Line 4467: function clearComparison() {
+Line 4472: function openComparisonModal() {
+Line 4555: function closeComparisonModal() {
+Line 4561: function handleOutsideClickComparison(e) {
+Line 4579: function applyFilters() {
+Line 4670: function resetAllFilters() {
+Line 4704: function parseCost(c) {
+Line 4711: function sortRows(rows, key, dir) {
+Line 4721: function levelClass(l) {
+Line 4727: function levelIcon(l) {
+Line 4733: function levelLabel(l) {
+Line 4740: function costHTML(c) {
+Line 4747: function supBadge(s) {
+Line 4757: function buildSections() {
+Line 4822: function renderSection(secId, rows) {
+Line 4967: function sortSection(secId, key) {
+Line 4991: function getCertModalContentHTML(cert) {
+Line 5129: function openCertModalByName(name) {
+Line 5143: function closeCertModal() {
+Line 5149: function handleOutsideClickModal(e) {
+Line 5156: function switchModalTab(tabId) {
+Line 5166: function navigateModal(direction) {
+Line 5196: function toggleUnivSupport(event) {
+Line 5202: function parseDurationToHours(d) {
+Line 5212: function updateRoiCalculator() {
+Line 5419: function showRoadmapsPage() {
+Line 5438: function hideRoadmapsPage() {
+Line 5454: function switchRoadmapPageTab(tabIdx) {
+Line 5459: function toggleUnivSupportInPage(even
+============================================================
+
+=== RESTORED DEFINITION FOR: function handleOutsideClickComparison ===
+function handleOutsideClickComparison(e) {
+Line 3531: function applyFilters() {
+Line 3622: function resetAllFilters() {
+Line 3656: function parseCost(c) {
+Line 3663: function sortRows(rows, key, dir) {
+Line 3673: function levelClass(l) {
+Line 3679: function levelIcon(l) {
+Line 3685: function levelLabel(l) {
+Line 3692: function costHTML(c) {
+Line 3699: function supBadge(s) {
+Line 3709: function buildSections() {
+Line 3774: function renderSection(secId, rows) {
+Line 3919: function sortSection(secId, key) {
+Line 3943: function getCertModalContentHTML(cert) {
+Line 4081: function openCertModalByName(name) {
+Line 4095: function closeCertModal() {
+Line 41
+<truncated 1406 bytes>
+ggleFavorite(name, event) {
+Line 4320: function toggleFavFilter() {
+Line 4327: function filterByQuick(stat) {
+Line 4339: function toggleProviderFilter(prov) {
+Line 4351: function toggleSupportFilter(sup) {
+Line 4363: function controlMinSlider() {
+Line 4380: function controlMaxSlider() {
+Line 4397: function updateSliderTrack() {
+Line 4414: function toggleComparison(certName, event) {
+Line 4435: function updateCompareDrawer() {
+Line 4462: function removeCompare(name) {
+Line 4467: function clearComparison() {
+Line 4472: function openComparisonModal() {
+Line 4555: function closeComparisonModal() {
+Line 4561: function handleOutsideClickComparison(e) {
+Line 4579: function applyFilters() {
+Line 4670: function resetAllFilters() {
+Line 4704: function parseCost(c) {
+Line 4711: function sortRows(rows, key, dir) {
+Line 4721: function levelClass(l) {
+Line 4727: function levelIcon(l) {
+Line 4733: function levelLabel(l) {
+Line 4740: function costHTML(c) {
+Line 4747: function supBadge(s) {
+Line 4757: function buildSections() {
+Line 4822: function renderSection(secId, rows) {
+Line 4967: function sortSection(secId, key) {
+Line 4991: function getCertModalContentHTML(cert) {
+Line 5129: function openCertModalByName(name) {
+Line 5143: function closeCertModal() {
+Line 5149: function handleOutsideClickModal(e) {
+Line 5156: function switchModalTab(tabId) {
+Line 5166: function navigateModal(direction) {
+Line 5196: function toggleUnivSupport(event) {
+Line 5202: function parseDurationToHours(d) {
+Line 5212: function updateRoiCalculator() {
+Line 5419: function showRoadmapsPage() {
+Line 5438: function hideRoadmapsPage() {
+Line 5454: function switchRoadmapPageTab(tabIdx) {
+Line 5459: function toggleUnivSupportInPage(event) {
+Line 5476: function renderRoadmapPageCon
+============================================================
+

@@ -1,0 +1,64 @@
+Found 6 occurrences:
+
+Occurrence 1:
+مع إمكانية التصفية، المقارنة، والربط بالجهات المانحة.
+    </p>
+    
+    <!-- Interactive Stat Counters -->
+    <div class="summary-cards">
+      <div class="s-card active-stat" id="stat-all" onclick="filterByQuick('all')">
+        <div class="s-card-num"><span>46</span><i class="fa-solid fa-folder-open"></i></div>
+        <div class="s-card-label">إجمالي الشهادات المتاحة</div>
+      </div>
+      <div class="s-
+--------------------------------------------------
+Occurrence 2:
+="s-card-num"><span>46</span><i class="fa-solid fa-folder-open"></i></div>
+        <div class="s-card-label">إجمالي الشهادات المتاحة</div>
+      </div>
+      <div class="s-card" id="stat-l1" onclick="filterByQuick('l1')">
+        <div class="s-card-num" style="color:#2dd4bf"><span>14</span><i class="fa-solid fa-seedling"></i></div>
+        <div class="s-card-label"><span class="s-card-dot" style="background:#2
+--------------------------------------------------
+Occurrence 3:
+fa-seedling"></i></div>
+        <div class="s-card-label"><span class="s-card-dot" style="background:#2dd4bf"></span>المستوى المبتدئ</div>
+      </div>
+      <div class="s-card" id="stat-l2" onclick="filterByQuick('l2')">
+        <div class="s-card-num" style="color:#60a5fa"><span>22</span><i class="fa-solid fa-layer-group"></i></div>
+        <div class="s-card-label"><span class="s-card-dot" style="background
+--------------------------------------------------
+Occurrence 4:
+layer-group"></i></div>
+        <div class="s-card-label"><span class="s-card-dot" style="background:#60a5fa"></span>المستوى المتوسط</div>
+      </div>
+      <div class="s-card" id="stat-l3" onclick="filterByQuick('l3')">
+        <div class="s-card-num" style="color:#c084fc"><span>10</span><i class="fa-solid fa-rocket"></i></div>
+        <div class="s-card-label"><span class="s-card-dot" style="background:#c08
+--------------------------------------------------
+Occurrence 5:
+cket"></i></div>
+        <div class="s-card-label"><span class="s-card-dot" style="background:#c084fc"></span>المستوى المتقدم</div>
+      </div>
+      <div class="s-card" id="stat-supported" onclick="filterByQuick('sup')">
+        <div class="s-card-num" style="color:#fbbf24"><span>19</span><i class="fa-solid fa-award"></i></div>
+        <div class="s-card-label">مدعومة بالكامل (هدف / محترف)</div>
+      </div>
+--------------------------------------------------
+Occurrence 6:
+t = 'all';
+  const supPills = document.querySelectorAll('.support-pill');
+  supPills.forEach(p => {
+    p.classList.remove('active');
+    if (p.id === 'sup-all') p.classList.add('active');
+  });
+  
+  filterByQuick('all');
+}
+
+function parseCost(c) {
+  const l = (c||'').toLowerCase();
+  if (l.includes('مجاني') || l.includes('free')) return 0;
+  const m = c.replace(/,/g,'').match(/[\d.]+/);
+  return m ? parseFloa
+--------------------------------------------------

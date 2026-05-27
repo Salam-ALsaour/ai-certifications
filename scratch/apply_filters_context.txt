@@ -1,0 +1,59 @@
+function applyFilters() {
+  const query = document.getElementById('searchInput').value.trim().toLowerCase();
+  
+
+  
+  const isFiltered = query || selectedMinPrice > 0 || selectedMaxPrice < 2500 || selectedSupport !== 'all' || activeQuickFilter !== 'all' || selectedProvider !== 'all' || showFavoritesOnly;
+  document.getElementById('resetBtn').style.display = isFiltered ? 'inline-flex' : 'none';
+  
+  let globalMatches = [];
+  
+  SECTIONS.forEach((sec, si) => {
+    const secId = 'sec-' + si;
+    const levels = sec.levels;
+    
+    let rows = DATA.filter(d => {
+      let matchLevel = levels.includes(d.l);
+      if (activeQuickFilter === 'l1' && d.l !== 'مبتدئ' && d.l !== 'مبتدئ - متوسط') matchLevel = false;
+      if (activeQuickFilter === 'l2' && d.l !== 'متوسط') matchLevel = false;
+      if (activeQuickFilter === 'l3' && d.l !== 'متقدم') matchLevel = false;
+      if (activeQuickFilter === 'sup' && d.s === 'غير مدعومة') matchLevel = false;
+      
+      const matchSearch = !query || 
+                          d.n.toLowerCase().includes(query) || 
+                          d.p.toLowerCase().includes(query) || 
+                          d.j.toLowerCase().includes(query) ||
+                          (d.desc && d.desc.toLowerCase().includes(query));
+                          
+      let matchCost = true;
+      const parsedCost = parseCost(d.c);
+      if (parsedCost !== -1) {
+        if (parsedCost < selectedMinPrice) matchCost = false;
+        if (selectedMaxPrice < 2500 && parsedCost > selectedMaxPrice) matchCost = false;
+      } else {
+        if (selectedMinPrice > 0) matchCost = false;
+      }
+      
+      let matchSup = true;
+      if (selectedSupport !== 'all') {
+        if (selectedSupport === 'هدف') {
+          matchSup = d.s.includes('هدف');
+        } else if (selectedSupport === 'محترف') {
+          matchSup = d.s.includes('محترف');
+        } else if (selectedSupport === 'كلاهما') {
+          matchSup = d.s === 'محترف + هدف';
+        } else if (selectedSupport === 'غير مدعومة') {
+          matchSup = d.s === 'غير مدعومة';
+        }
+      }
+      
+      const matchFav = !showFavoritesOnly || favorites.includes(d.n);
+      
+      let matchProv = true;
+      if (selectedProvider !== 'all') {
+        const provLower = d.p.toLowerCase();
+        const selLower = selectedProvider.toLowerCase();
+        if (selLower === 'google') {
+          matchProv = provLower.includes('google');
+        } else if (selLower === 'ibm') {
+          matchProv = provLower.includes

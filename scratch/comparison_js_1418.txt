@@ -1,0 +1,39 @@
+function toggleComparison(certName, event) {\r
+-  const cert = DATA.find(c => c.n === certName);\r
+-  if (!cert) return;\r
+-  \r
+-  const isChecked = event.target.checked;\r
+-  const idx = comparedCerts.findIndex(c => function applyFilters() {\r
+-  const query = document.getElementById('searchInput').value.trim().toLowerCase();\r
+-  \r
+-  const isFiltered = query || selectedMinPrice > 0 || selectedMaxPrice < 2500 || selectedSupport !== 'all' || activeQuickFilter !== 'all' || selectedProvider !== 'all' || selectedClassification !== 'all' || showFavoritesOnly;\r
+-  document.getElementById('resetBtn').style.display = isFiltered ? 'inline-flex' : 'none';\r
+-  \r
+-  let globalMatches = [];\r
+-  \r
+-  SECTIONS.forEach((sec, si) => {\r
+-    const secId = 'sec-' + si;\r
+-  const idx = comparedCerts.findIndex(c => c.n === certName);\r
+-  if (isChecked && idx === -1) {\r
+-    if (comparedCerts.length >= 3) {\r
+-      showToast("يمكنك مقارنة 3 شهادات فقط", "warning");\r
+-      event.target.checked = false;\r
+-      return;\r
+-    }\r
+-    comparedCerts.push(cert);\r
+-  } else if (!isChecked && idx > -1) {\r
+-    comparedCerts.splice(idx, 1);\r
+-  }\r
+-  updateComparisonUI();\r
+-}\r
+-\r
+-/* ══════════════════════════════════════════════\r
+-   FILTER ENGINE\r
+-   ══════════════════════════════════════════════ */\r
++  const backdrop = document.getElementById('sid�═══════ */\r
+ const LEVEL_ORDER = {'مبتدئ':1,'مبتدئ - متوسط':2,'متوسط':3,'متقدم':4};\r
+ const SUP_ORDER   = {'محترف + هدف':1,'هدف فقط':2,'محترف فقط':3,'غير مدعومة':4};\r
+ const SECTIONS = [\r
+[diff_block_end]
+
+Please note that the above snippet only shows the MODIFIED lines from the last change. It shows up to 3 lines of unchanged lines before and after the modified lines. The actual file contents may have many more lines not shown."}

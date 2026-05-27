@@ -1,0 +1,36 @@
+Found 1 script blocks.
+Script block 0: length = 120604
+--- FIRST 500 CHARACTERS ---
+
+/* ══════════════════════════════════════════════
+   DATA (Fully enriched with direct URLs and details)
+   ══════════════════════════════════════════════ */
+const DATA = [
+  {
+    "n": "AI for Business Leaders",
+    "p": "Udacity",
+    "l": "مبتدئ",
+    "c": "$675",
+    "v": "Lifetime",
+    "s": "غير مدعومة",
+    "j": "AI Strategy Manager",
+    "desc": "Master the foundations of AI and machine learning to drive business strategy, lead technical projects, and make critical product decisions.",
+ 
+--- LAST 500 CHARACTERS ---
+
+  
+  document.querySelector('#stat-all .s-card-num span').textContent = total;
+  document.querySelector('#stat-l1 .s-card-num span').textContent = l1;
+  document.querySelector('#stat-l2 .s-card-num span').textContent = l2;
+  document.querySelector('#stat-l3 .s-card-num span').textContent = l3;
+  document.querySelector('#stat-supported .s-card-num span').textContent = sup;
+}
+
+buildSections();
+applyFilters();
+updateThemeToggleButton();
+updateSliderTrack();
+checkShareHash();
+updateStatCounters();
+
+----------------------------
